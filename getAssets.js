@@ -8,7 +8,9 @@ const SPECIALCHEM_KEYWORD = "specialchem";
 const ALL_KEYWORDS = [...PDF_NAME_KEYWORDS, SPECIALCHEM_KEYWORD];
 
 // Phrases to exclude (case-insensitive)
-const EXCLUDE_PHRASES = ["oem campusplastics"];
+// const EXCLUDE_PHRASES = ["oem campusplastics"];
+// const EXCLUDE_REGEX = /oem[\s\-_]*campusplastics/i;
+const EXCLUDE_REGEX = /oem[\s\-_]*campusplastics?/i;
 
 export async function getAssets() {
   const storagepath = path.resolve(process.cwd(), "storage");
@@ -34,8 +36,9 @@ export async function getAssets() {
           const name = fileName.toLowerCase();
 
           // exclude if it contains any banned phrase
-          if (EXCLUDE_PHRASES.some((p) => name.includes(p.toLowerCase())))
-            return false;
+          // if (EXCLUDE_PHRASES.some((p) => name.includes(p.toLowerCase())))
+          //   return false;
+            if (EXCLUDE_REGEX.test(fileName)) return false; 
 
           // otherwise match keywords
           return ALL_KEYWORDS.some((k) => name.includes(k.toLowerCase()));
