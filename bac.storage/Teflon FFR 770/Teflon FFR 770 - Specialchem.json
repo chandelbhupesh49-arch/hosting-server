@@ -1,0 +1,260 @@
+{
+  "Product Name": "Teflon™ FFR 770",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Fluoropolymers",
+  "Supplier": "Chemours",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Nucleated",
+  "Chemical family": null,
+  "Conversion Mode": "Gas Assisted Injection Molding|",
+  "Description": "Teflon™ FFR 770 by Chemours is a white colored fluroplastic grade. Designed for processing by extrusion and nitrogen gas injection molding. Possesses a superior nucleant and offers reduced dielectric constant. Teflon™ FFR 770 is used in high frequency signal transmission cables and foam cells for insulation applications. Meets the U.S. Environmental Protection Agency (EPA) 2010/15 PFOA regulations.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "U.S.(EPA)2010/15 PFOA"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.04"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.04"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.04"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.0006"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.0005"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.04"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.04"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.04"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.0006"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.0005"
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.04"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.04"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.04"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.0006"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.0005"
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 372°C / 5 kg",
+          "Test method": "ISO 12086",
+          "Value & unit": "30 g/10 min"
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "2.14"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 372°C / 5 kg",
+          "Test method": "ISO 12086",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "2.14"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 372°C / 5 kg",
+          "Test method": "ISO 12086",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "2.14"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ASTM D4591",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ASTM D4591",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ASTM D4591",
+          "Value & unit": "500 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

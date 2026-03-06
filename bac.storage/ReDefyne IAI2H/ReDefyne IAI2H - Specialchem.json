@@ -1,0 +1,614 @@
+{
+  "Product Name": "ReDefyne™ IAI2H BK0858",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyamide (PA) / Nylon",
+  "Supplier": "Ascend Performance Materials",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Solvent Resistant| | Oil Resistant| | Ductile| | Toughness, Low Temperature| | Pre Consumer Recycled Content| | Impact Resistance, Low Temp.| | Processability, Good| | Heat stabilized| | Strength, Good| | Impact resistance, High| | Impact modified| | Gasoline Resistance| | General purpose| | Abrasion resistance, Good| | Chemical resistance, Good",
+  "Chemical family": "PA 66 (Nylon 66)",
+  "Conversion Mode": "Injection Molding",
+  "Description": "ReDefyne™ IAI2H BK0858 by Ascend Performance Materials is a 100% pre-consumer recycled, medium impact modified, heat stabilized polyamide 66 (PA 66). It is a general purpose, chemical-, gasoline-, oil and solvent resistant grade. It balances strength, ductility and thermal resistance, making it an excellent choice for automotive fastener applications. It offers abrasion-, high impact- & low temperature impact resistance, good processability and low temperature toughness. ReDefyne™ IAI2H BK0858 is suitable for processing by injection molding.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Color": "Black"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60243",
+          "Value & unit": "12 kV/mm"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60093",
+          "Value & unit": "1x109 ohm-m"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60243",
+          "Value & unit": "12 kV/mm"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60243",
+          "Value & unit": "304.8 V/mil"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "2300 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "70 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At +23°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "16 kJ/m2"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At -30°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "11 kJ/m2"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At -30°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "16 kJ/m2"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At +23°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "18 kJ/m2"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At +23°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "No Break"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At -30°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "No Break"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "2800 MPa"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "22 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "52 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "2300 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "70 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At +23°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "16 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At -30°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "11 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At -30°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "16 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At +23°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "18 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At +23°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At -30°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "2800 MPa"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "22 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "52 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "333586.796779 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "10152.6416411 psi"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At +23°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "7.608 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At -30°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "5.2305 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At -30°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "7.608 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At +23°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "8.559 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At +23°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At -30°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "406105.665644 psi"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "22 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "7541.96236196 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "60 MPa"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "60 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "8702.2642638 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.1 g/cm3"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "1.8 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "1.6 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "1.2 %"
+        },
+        {
+          "Properties": "Water Absorption at Equilibrium",
+          "Test condition": "At 23°C, 50% R.H.",
+          "Test method": "ISO 62",
+          "Value & unit": "2.3 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.1 g/cm³"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "1.8 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "1.6 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "1.2 %"
+        },
+        {
+          "Properties": "Water Absorption at Equilibrium",
+          "Test condition": "At 23°C, 50% R.H.",
+          "Test method": "ISO 62",
+          "Value & unit": "2.3 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "9.17994 lb/gal"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "1.8 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "1.6 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "1.2 %"
+        },
+        {
+          "Properties": "Water Absorption at Equilibrium",
+          "Test condition": "At 23°C, 50% R.H.",
+          "Test method": "ISO 62",
+          "Value & unit": "2.3 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "At 23 to 55°C, 2.00 mm",
+          "Test method": "ISO 11359-2",
+          "Value & unit": "111 E-6/K"
+        },
+        {
+          "Properties": "CTE, Linear, Transverse to Flow",
+          "Test condition": "At 23 to 55°C, 2.00 mm",
+          "Test method": "ISO 11359-2",
+          "Value & unit": "136 E-6/K"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 0.45 MPa",
+          "Test method": "ISO 75-2-B",
+          "Value & unit": "185 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 1.80 MPa",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "63 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "At 23 to 55°C, 2.00 mm",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "CTE, Linear, Transverse to Flow",
+          "Test condition": "At 23 to 55°C, 2.00 mm",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 0.45 MPa",
+          "Test method": "ISO 75-2-B",
+          "Value & unit": "185 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 1.80 MPa",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "63 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "At 23 to 55°C, 2.00 mm",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "CTE, Linear, Transverse to Flow",
+          "Test condition": "At 23 to 55°C, 2.00 mm",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 0.45 MPa",
+          "Test method": "ISO 75-2-B",
+          "Value & unit": "365 °F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 1.80 MPa",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "145.4 °F"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "500 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

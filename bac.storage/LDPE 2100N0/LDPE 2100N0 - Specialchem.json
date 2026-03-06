@@ -1,0 +1,467 @@
+{
+  "Product Name": "SABIC® LDPE 2100N0",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyethylene (PE)",
+  "Supplier": "SABIC",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Density, Low| | Toughness, Ultra High| | Processability, Good| | Additive Free| | Drawdown, Good",
+  "Chemical family": "Low-Density Polyethylene (LDPE)",
+  "Conversion Mode": "Blown Film Extrusion|",
+  "Description": "SABIC® LDPE 2100N0 by SABIC is an additive-free, low-density polyethylene (LDPE) grade. It exhibits very good toughness, biaxial shrink properties, good draw down ability and very low energy consumption during processing. It is suitable for processing by blown film extrusion. SABIC® LDPE 2100N0 is recommended for heavy duty film applications like shrink hoods, industrial sacks, carrier bags and liners.",
+  "General Properties": "-",
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Blocking Load",
+          "Test condition": "",
+          "Test method": "SABIC Method",
+          "Value & unit": "20 g"
+        },
+        {
+          "Properties": "Coefficient of Friction (COF)",
+          "Test condition": "",
+          "Test method": "ASTM D1894",
+          "Value & unit": "1"
+        },
+        {
+          "Properties": "Impact Strength",
+          "Test condition": "",
+          "Test method": "ASTM D4272",
+          "Value & unit": "30 kJ/m"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "190 MPa"
+        },
+        {
+          "Properties": "Re-blocking Load",
+          "Test condition": "",
+          "Test method": "SABIC Method",
+          "Value & unit": "10 g"
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "TD",
+          "Test method": "ISO 6383-2",
+          "Value & unit": "30 kN/m"
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "MD",
+          "Test method": "ISO 6383-2",
+          "Value & unit": "30 kN/m"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "> 500 %"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break MD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "> 200 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "23 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "MD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "28 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Blocking Load",
+          "Test condition": "",
+          "Test method": "SABIC Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Coefficient of Friction (COF)",
+          "Test condition": "",
+          "Test method": "ASTM D1894",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength",
+          "Test condition": "",
+          "Test method": "ASTM D4272",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "190 MPa"
+        },
+        {
+          "Properties": "Re-blocking Load",
+          "Test condition": "",
+          "Test method": "SABIC Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "TD",
+          "Test method": "ISO 6383-2",
+          "Value & unit": "30 N/mm"
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "MD",
+          "Test method": "ISO 6383-2",
+          "Value & unit": "30 N/mm"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "> 500 %"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break MD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "> 200 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "23 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "MD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "28 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Blocking Load",
+          "Test condition": "",
+          "Test method": "SABIC Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Coefficient of Friction (COF)",
+          "Test condition": "",
+          "Test method": "ASTM D1894",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength",
+          "Test condition": "",
+          "Test method": "ASTM D4272",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "27557.1701687 psi"
+        },
+        {
+          "Properties": "Re-blocking Load",
+          "Test condition": "",
+          "Test method": "SABIC Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "TD",
+          "Test method": "ISO 6383-2",
+          "Value & unit": "155.1 lbf/in"
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "MD",
+          "Test method": "ISO 6383-2",
+          "Value & unit": "155.1 lbf/in"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "> 500 %"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break MD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "> 200 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "3335.86796779 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "MD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "4061.05665644 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Haze",
+          "Test condition": "",
+          "Test method": "ASTM D1003",
+          "Value & unit": "12 %"
+        }
+      ],
+      "section": "Optical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Haze",
+          "Test condition": "",
+          "Test method": "ASTM D1003",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Optical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Haze",
+          "Test condition": "",
+          "Test method": "ASTM D1003",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Optical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "11 MPa"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "11 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "TD",
+          "Test method": "ISO 527-3",
+          "Value & unit": "1595.41511503 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D1505",
+          "Value & unit": "921 kg/m3"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": "0.33 dg/min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D1505",
+          "Value & unit": "0.921 g/cm³"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D1505",
+          "Value & unit": "7.6861134 lb/gal"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "At 10 N",
+          "Test method": "ISO 306-A",
+          "Value & unit": "93 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "At 10 N",
+          "Test method": "ISO 306-A",
+          "Value & unit": "93 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "At 10 N",
+          "Test method": "ISO 306-A",
+          "Value & unit": "199.4 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

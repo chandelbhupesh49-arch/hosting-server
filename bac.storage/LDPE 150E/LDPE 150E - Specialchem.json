@@ -1,0 +1,453 @@
+{
+  "Product Name": "DOW™ LDPE 150E",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyethylene (PE)",
+  "Supplier": "Dow",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | US FDA| | REACH| | RoHS| | Mechanical Properties, Good| | Stiffness, Good| | Bubble Stability, Good| | Processability, Good",
+  "Chemical family": "Low-Density Polyethylene (LDPE)",
+  "Conversion Mode": "Extrusion|",
+  "Description": "DOW™ LDPE 150E by Dow is a low-density polyethylene (LDPE) grade. It can be extruded using conventional blown film equipment that exhibits a balance of processability, stiffness, physical- and mechanical properties. Offers excellent bubble stability and shrinkage. Designed for heavy duty shipping sacks, collation shrink, heavy duty industrial and agricultural films. DOW™ LDPE 150E by Dow complies with U.S. FDA 21 CFR 177.1520, US FDA DMF, EU No. 10/2011, REACH and RoHS.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "EU No. 10/2011 RoHS REACH US FDA DMF US FDA 21 CFR 177.1520",
+    "Food Contact Approval": "Yes"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Film Thickness",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "100 µm"
+        }
+      ],
+      "section": "Films properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Film Thickness",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Films properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Film Thickness",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Films properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "2% Secant Tensile Modulus, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527-3",
+          "Value & unit": "128 MPa"
+        },
+        {
+          "Properties": "2% Secant Tensile Modulus, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527-3",
+          "Value & unit": "128 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Dart Drop",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 7765-1A",
+          "Value & unit": "430 g"
+        },
+        {
+          "Properties": "Tear Strength, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D1922",
+          "Value & unit": "270 g"
+        },
+        {
+          "Properties": "Tear Strength, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D1922",
+          "Value & unit": "480 g"
+        },
+        {
+          "Properties": "Tensile Strength, Yield, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": "7.6 MPa"
+        },
+        {
+          "Properties": "Tensile Strength, Yield, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": "9.2 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "2% Secant Tensile Modulus, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527-3",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "2% Secant Tensile Modulus, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527-3",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Dart Drop",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 7765-1A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength, Yield, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength, Yield, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "2% Secant Tensile Modulus, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527-3",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "2% Secant Tensile Modulus, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527-3",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Dart Drop",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 7765-1A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength, Yield, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength, Yield, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D882",
+          "Value & unit": "470 %"
+        },
+        {
+          "Properties": "Elongation at Break, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D882",
+          "Value & unit": "530 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": "21 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": "20.5 MPa"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D882",
+          "Value & unit": "470 %"
+        },
+        {
+          "Properties": "Elongation at Break, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D882",
+          "Value & unit": "530 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": "21 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": "20.5 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D882",
+          "Value & unit": "470 %"
+        },
+        {
+          "Properties": "Elongation at Break, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ASTM D882",
+          "Value & unit": "530 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break, MD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": "3045.79249233 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break, TD",
+          "Test condition": "At 100µm",
+          "Test method": "ISO 527",
+          "Value & unit": "2973.273623465 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.921 g/cm3"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": "0.25 g/10 min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.921 g/cm³"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "7.6861134 lb/gal"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "96 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "96 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "204.8 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

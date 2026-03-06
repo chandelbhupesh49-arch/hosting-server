@@ -1,0 +1,290 @@
+{
+  "Product Name": "TRIPET® 2550G30LW",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyester",
+  "Supplier": "Samyang",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Weldable, Laser| | Filled, Glass Fiber",
+  "Chemical family": "Polyethylene Terephthalate (PET)",
+  "Conversion Mode": "-",
+  "Description": "TRIPET® 2550G30LW is a 30% glass fiber filled polyethylene terephthalate (PET) grade by Samyang. Exhibits good laser welding transmission. TRIPET® 2550G30LW is recommended for automotive exterior applications.",
+  "General Properties": "-",
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "84100 kgf/cm2"
+        },
+        {
+          "Properties": "Flexural Yield Strength",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "2250 kgf/cm2"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "13.8 kgf-cm/cm"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "8247.39265 MPa"
+        },
+        {
+          "Properties": "Flexural Yield Strength",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "220.649625 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "1196183.1721 psi"
+        },
+        {
+          "Properties": "Flexural Yield Strength",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "32002.52244075 psi"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "1140 kgf/cm2"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "111.79581 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "16214.61136998 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "3 mm Thickness",
+          "Test method": "ASTM D955",
+          "Value & unit": "0.2 - 0.4 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "",
+          "Test method": "ASTM D1238",
+          "Value & unit": "12.2 g/10 min"
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.54"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "3 mm Thickness",
+          "Test method": "ASTM D955",
+          "Value & unit": "0.2 - 0.4 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.54"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "3 mm Thickness",
+          "Test method": "ASTM D955",
+          "Value & unit": "0.2 - 0.4 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.54"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "182 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "182 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "359.6 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

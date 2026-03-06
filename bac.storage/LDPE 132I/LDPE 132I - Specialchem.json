@@ -1,0 +1,576 @@
+{
+  "Product Name": "DOW™ LDPE 132I",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyethylene (PE)",
+  "Supplier": "Dow",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": "-",
+  "Chemical family": "Low-Density Polyethylene (LDPE)",
+  "Conversion Mode": "Extrusion|",
+  "Description": "DOW™ LDPE 132I is a barefoot, low density polyethylene (LDPE) grade. Provides chemical stability. Designed for blown film extrusion process. Recommended for shrink film, shipping sacks, construction film and other gauge film applications. Complies with U.S. FDA 21 CFR 177.1520 (c) 2.2, Canadian HPFB No Objection (With Limitations), EU, No 10/2011 and EU Directive 2011/65/EU (RoHS).",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "EU, No 10/2011 RoHS",
+    "Food Contact Approval": "Yes"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Film Puncture Resistance",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "Dow Method",
+          "Value & unit": "5.71 J/cm3"
+        },
+        {
+          "Properties": "Film Thickness - Tested",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "51 µm"
+        },
+        {
+          "Properties": "Film Toughness",
+          "Test condition": "TD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "211 J/cm3"
+        },
+        {
+          "Properties": "Film Toughness",
+          "Test condition": "MD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "216 J/cm3"
+        }
+      ],
+      "section": "Films properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Film Puncture Resistance",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "Dow Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Film Thickness - Tested",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Film Toughness",
+          "Test condition": "TD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Film Toughness",
+          "Test condition": "MD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Films properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Film Puncture Resistance",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "Dow Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Film Thickness - Tested",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Film Toughness",
+          "Test condition": "TD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Film Toughness",
+          "Test condition": "MD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Films properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Impact Strength, Dart Drop",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D1709-A",
+          "Value & unit": "190 g"
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "MD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D1922",
+          "Value & unit": "300 g"
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "TD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D1922",
+          "Value & unit": "180 g"
+        },
+        {
+          "Properties": "Tensile Strength at Yield, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "12.1 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Yield, TD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "12.1 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Impact Strength, Dart Drop",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D1709-A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "MD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "TD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength at Yield, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "12.1 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Yield, TD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "12.1 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Impact Strength, Dart Drop",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D1709-A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "MD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "TD : 2.0 mil (51 µm)",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength at Yield, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "1754.956626533 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Yield, TD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "1754.956626533 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Gloss",
+          "Test condition": "45°, 2.00 mil (50.8 µm)",
+          "Test method": "ASTM D2457",
+          "Value & unit": "50"
+        },
+        {
+          "Properties": "Haze",
+          "Test condition": "2.00 mil (50.8 µm)",
+          "Test method": "ASTM D1003",
+          "Value & unit": "11 %"
+        }
+      ],
+      "section": "Optical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Gloss",
+          "Test condition": "45°, 2.00 mil (50.8 µm)",
+          "Test method": "ASTM D2457",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Haze",
+          "Test condition": "2.00 mil (50.8 µm)",
+          "Test method": "ASTM D1003",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Optical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Gloss",
+          "Test condition": "45°, 2.00 mil (50.8 µm)",
+          "Test method": "ASTM D2457",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Haze",
+          "Test condition": "2.00 mil (50.8 µm)",
+          "Test method": "ASTM D1003",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Optical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "470 %"
+        },
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "660 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "31.8 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break, TD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "28.9 MPa"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "470 %"
+        },
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "660 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "31.8 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break, TD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "28.9 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "470 %"
+        },
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "660 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break, MD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "4612.200059814 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break, TD",
+          "Test condition": "2.0 mil (51 µm)",
+          "Test method": "ASTM D882",
+          "Value & unit": "4191.590620397 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.921 g/cm3"
+        },
+        {
+          "Properties": "Density, Base Resin",
+          "Test condition": "",
+          "Test method": "Dow method",
+          "Value & unit": "0.921 g/cm3"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C/2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": "0.25 g/10 min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.921 g/cm³"
+        },
+        {
+          "Properties": "Density, Base Resin",
+          "Test condition": "",
+          "Test method": "Dow method",
+          "Value & unit": "0.921 g/cm³"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C/2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "7.6861134 lb/gal"
+        },
+        {
+          "Properties": "Density, Base Resin",
+          "Test condition": "",
+          "Test method": "Dow method",
+          "Value & unit": "7.6861134 lb/gal"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C/2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melting Point",
+          "Test condition": "DSC",
+          "Test method": "Dow Method",
+          "Value & unit": "110 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "96.1 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melting Point",
+          "Test condition": "DSC",
+          "Test method": "Dow Method",
+          "Value & unit": "110 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "96.1 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melting Point",
+          "Test condition": "DSC",
+          "Test method": "Dow Method",
+          "Value & unit": "230 °F"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "204.98 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

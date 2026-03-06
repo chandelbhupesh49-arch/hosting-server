@@ -1,0 +1,434 @@
+{
+  "Product Name": "KINGFA® PBT-G30",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyester",
+  "Supplier": "Kingfa",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Strength, High| | Filled, Glass Fiber| | Heat Resistance, High| | Mechanical Properties, Excellent",
+  "Chemical family": "Polybutylene Terephthalate (PBT)",
+  "Conversion Mode": "Injection Molding",
+  "Description": "KINGFA® PBT-G30 by Kingfa is polybutylene terephthalate (PBT) grade reinforced with 30% glass fiber. It possesses high strength, good size stability and dimensional stability. It exhibits high heat resistance, high mechanical- and excellent balance properties. It is suitable for processing by injection molding. KINGFA® PBT-G30 is used in appliance parts, automotive handle, door latch, electronics and electrical markets.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Color": "Opaque"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "At 73°F",
+          "Test method": "ASTM D257",
+          "Value & unit": "1016 ohm-cm"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "At 73°F",
+          "Test method": "ASTM D257",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "At 73°F",
+          "Test method": "ASTM D257",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 1.5-1.65 mm",
+          "Test method": "",
+          "Value & unit": "HB"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 1.5-1.65 mm",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 1.5-1.65 mm",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "At 10 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "2.8 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 2 mm/min",
+          "Test method": "ASTM D790",
+          "Value & unit": "8000 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 2 mm/min",
+          "Test method": "ASTM D790",
+          "Value & unit": "190 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell R",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": "120"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C, 3.2 mm",
+          "Test method": "ASTM D256",
+          "Value & unit": "110 J/m"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "At 10 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "135 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "At 10 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "2.8 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 2 mm/min",
+          "Test method": "ASTM D790",
+          "Value & unit": "8000 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 2 mm/min",
+          "Test method": "ASTM D790",
+          "Value & unit": "190 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell R",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C, 3.2 mm",
+          "Test method": "ASTM D256",
+          "Value & unit": "110 J/m"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "At 10 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "135 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "At 10 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "2.8 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 2 mm/min",
+          "Test method": "ASTM D790",
+          "Value & unit": "1160301.9018 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 2 mm/min",
+          "Test method": "ASTM D790",
+          "Value & unit": "27557.1701687 psi"
+        },
+        {
+          "Properties": "Hardness, Rockwell R",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C, 3.2 mm",
+          "Test method": "ASTM D256",
+          "Value & unit": "2.057 ft-lb/in"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "At 10 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "19580.09459355 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.53 g/cm3"
+        },
+        {
+          "Properties": "Glass Fiber Content",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "30 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D955",
+          "Value & unit": "0.3 - 0.9 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ASTM D570",
+          "Value & unit": "0.06 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.53 g/cm³"
+        },
+        {
+          "Properties": "Glass Fiber Content",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D955",
+          "Value & unit": "0.3 - 0.9 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ASTM D570",
+          "Value & unit": "0.06 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D792",
+          "Value & unit": "12.768462 lb/gal"
+        },
+        {
+          "Properties": "Glass Fiber Content",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D955",
+          "Value & unit": "0.3 - 0.9 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ASTM D570",
+          "Value & unit": "0.06 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "At 6.4 mm",
+          "Test method": "ASTM D648",
+          "Value & unit": "220 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "At 6.4 mm",
+          "Test method": "ASTM D648",
+          "Value & unit": "212 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "At 6.4 mm",
+          "Test method": "ASTM D648",
+          "Value & unit": "220 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "At 6.4 mm",
+          "Test method": "ASTM D648",
+          "Value & unit": "212 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "At 6.4 mm",
+          "Test method": "ASTM D648",
+          "Value & unit": "428 °F"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "At 6.4 mm",
+          "Test method": "ASTM D648",
+          "Value & unit": "413.6 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

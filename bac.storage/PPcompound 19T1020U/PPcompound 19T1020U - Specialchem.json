@@ -1,0 +1,431 @@
+{
+  "Product Name": "SABIC® PPcompound 19T1020U",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polypropylene (PP)",
+  "Supplier": "SABIC",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | UV-Stabilized| | General purpose| | Filled, Talc| | Heat stabilized| | Flow, High| | Homopolymer",
+  "Chemical family": "Homopolymer PP",
+  "Conversion Mode": "Injection Molding",
+  "Description": "SABIC® PPcompound 19T1020U by SABIC is a general purpose, 20% talcum filled polypropylene (PP) homopolymer grade. It offers high flow, long term heat- and UV stability. It is suitable for processing by injection molding. SABIC® PPcompound 19T1020U is used in electrical and electronics applications.",
+  "General Properties": "-",
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 3 mm",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "750 °C"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 3 mm",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "750 °C"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 3 mm",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "1382 °F"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178-1A",
+          "Value & unit": "3200 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At -20°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "1 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 0°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "1.5 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "2 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break",
+          "Test method": "ISO 527-1A",
+          "Value & unit": "10.5 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-1A",
+          "Value & unit": "32 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178-1A",
+          "Value & unit": "3200 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At -20°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "1 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 0°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "1.5 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "2 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break",
+          "Test method": "ISO 527-1A",
+          "Value & unit": "10.5 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-1A",
+          "Value & unit": "32 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178-1A",
+          "Value & unit": "464120.760736 psi"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At -20°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "0.4755 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 0°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "0.71325 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "0.951 ft-lb/in²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break",
+          "Test method": "ISO 527-1A",
+          "Value & unit": "10.5 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-1A",
+          "Value & unit": "4641.20760736 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "",
+          "Test method": "ISO 527-1A",
+          "Value & unit": "36 MPa"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "",
+          "Test method": "ISO 527-1A",
+          "Value & unit": "36 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "",
+          "Test method": "ISO 527-1A",
+          "Value & unit": "5221.35855828 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1050 kg/m3"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "At 65x65x3.2 mm, 24 hr after Injection Molding",
+          "Test method": "SABIC Method",
+          "Value & unit": "0.95 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 230°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": "18 dg/ min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.05 g/cm³"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "At 65x65x3.2 mm, 24 hr after Injection Molding",
+          "Test method": "SABIC Method",
+          "Value & unit": "0.95 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 230°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "8.76267 lb/gal"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "At 65x65x3.2 mm, 24 hr after Injection Molding",
+          "Test method": "SABIC Method",
+          "Value & unit": "0.95 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 230°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "At -30°C to 100°C",
+          "Test method": "ISO 11359-2",
+          "Value & unit": "58 µm/m-K"
+        },
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75",
+          "Value & unit": "73 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75",
+          "Value & unit": "128 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "At -30°C to 100°C",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75",
+          "Value & unit": "73 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75",
+          "Value & unit": "128 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "At -30°C to 100°C",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75",
+          "Value & unit": "163.4 °F"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75",
+          "Value & unit": "262.4 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

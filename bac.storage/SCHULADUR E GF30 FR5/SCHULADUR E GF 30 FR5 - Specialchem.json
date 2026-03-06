@@ -1,0 +1,470 @@
+{
+  "Product Name": "SCHULADUR® E GF 30 FR5",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyester",
+  "Supplier": "LyondellBasell",
+  "Availability": " Product Status:AVAILABILITY NOT CONFIRMED. The last time this product was checked, its availability could not be confirmed. If you have more information about its availability, please contact us AVAILABILITY NOT CONFIRMED. The last time this product was checked, its availability could not be confirmed. If you have more information about its availability, please contact us The last time this product was checked, its availability could not be confirmed. If you have more information about its availability, please contact us",
+  "Benefits": " | Sliding| | Dimensional stability, Good| | Strength, High| | Heat Aging Resistance, Good| | Rigidity, High| | Heat Deflection Temperature, High| | Surface Finish, Good| | Flame retarded, Halogen based| | Heat Resistance, High| | Crystalline, Semi| | Filled, Glass Fiber| | Flame retarded| | Antimony Content, None| | Color stability, Good| | Chemical resistance, Good",
+  "Chemical family": "Polyethylene Terephthalate (PET)",
+  "Conversion Mode": "Injection Molding",
+  "Description": "SCHULADUR® E GF 30 FR5 by LyondellBasell is a semi-crystalline, antimony free, halogenated, flame retardant polyethylene terephthalate (PET) grade reinforced with 30% glass fiber. It does not contain polybrominated diphenyl ether (PBDE). This grade xhibits cold impact strength, high heat deflection temperature, excellent surface finish, high temperature color stability, low water absorption and excellent dimensional stability. SCHULADUR® E GF 30 FR5 displays high rigidity & strength, outstanding heat aging performance, excellent resistance to weathering, good sliding properties and good chemical resistance. It is processed by injection molding. Recommended for industrial, electronic and automotive applications.",
+  "General Properties": "-",
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC 60112",
+          "Value & unit": "300 V"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC 60112",
+          "Value & unit": "300 V"
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC 60112",
+          "Value & unit": "300 V"
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "1.50 mm, 3.00 mm, internal",
+          "Test method": "",
+          "Value & unit": "5VA class"
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "1.50 mm, 3.00 mm",
+          "Test method": "IEC 60695-11-10, -20",
+          "Value & unit": "5VA class"
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "0.800 mm, 1.60 mm, 3.20 mm",
+          "Test method": "IEC 60695-11-10, -20",
+          "Value & unit": "V-0 class"
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "0.750 mm, 1.50 mm, 3.00 mm",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "0.750 mm, 1.50 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "930 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "3.00 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "960 °C"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "1.50 mm, 3.00 mm, internal",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "1.50 mm, 3.00 mm",
+          "Test method": "IEC 60695-11-10, -20",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "0.800 mm, 1.60 mm, 3.20 mm",
+          "Test method": "IEC 60695-11-10, -20",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "0.750 mm, 1.50 mm, 3.00 mm",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "0.750 mm, 1.50 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "930 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "3.00 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "960 °C"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "1.50 mm, 3.00 mm, internal",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "1.50 mm, 3.00 mm",
+          "Test method": "IEC 60695-11-10, -20",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "0.800 mm, 1.60 mm, 3.20 mm",
+          "Test method": "IEC 60695-11-10, -20",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "0.750 mm, 1.50 mm, 3.00 mm",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "1760 °F"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "0.750 mm, 1.50 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "1706 °F"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "3.00 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "1760 °F"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "2.0 mm/min",
+          "Test method": "ISO 178",
+          "Value & unit": "12400 MPa"
+        },
+        {
+          "Properties": "Flexural Stress",
+          "Test condition": "2.0 mm/min, 1.7 % Strain",
+          "Test method": "ISO 178",
+          "Value & unit": "220 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "-30°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "10 kJ/m2"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "23°C",
+          "Test method": "ISO 179/1eA 2",
+          "Value & unit": "10 kJ/m2"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "23°C",
+          "Test method": "ISO 179",
+          "Value & unit": "30 kJ/m2"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "-30°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "30 kJ/m2"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "",
+          "Test method": "ISO 527-2-1A-1",
+          "Value & unit": "12300 MPa"
+        },
+        {
+          "Properties": "Tensile Strain at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-2-1A-5",
+          "Value & unit": "1.7 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-2-1A-5",
+          "Value & unit": "135 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "2.0 mm/min",
+          "Test method": "ISO 178",
+          "Value & unit": "12400 MPa"
+        },
+        {
+          "Properties": "Flexural Stress",
+          "Test condition": "2.0 mm/min, 1.7 % Strain",
+          "Test method": "ISO 178",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "-30°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "10 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "23°C",
+          "Test method": "ISO 179/1eA 2",
+          "Value & unit": "10 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "23°C",
+          "Test method": "ISO 179",
+          "Value & unit": "30 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "-30°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "30 kJ/m²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "",
+          "Test method": "ISO 527-2-1A-1",
+          "Value & unit": "12300 MPa"
+        },
+        {
+          "Properties": "Tensile Strain at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-2-1A-5",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-2-1A-5",
+          "Value & unit": "135 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "2.0 mm/min",
+          "Test method": "ISO 178",
+          "Value & unit": "1798467.9479 psi"
+        },
+        {
+          "Properties": "Flexural Stress",
+          "Test condition": "2.0 mm/min, 1.7 % Strain",
+          "Test method": "ISO 178",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "-30°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "4.755 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "23°C",
+          "Test method": "ISO 179/1eA 2",
+          "Value & unit": "4.755 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "23°C",
+          "Test method": "ISO 179",
+          "Value & unit": "14.265 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "-30°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "14.265 ft-lb/in²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "",
+          "Test method": "ISO 527-2-1A-1",
+          "Value & unit": "1783964.1741 psi"
+        },
+        {
+          "Properties": "Tensile Strain at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-2-1A-5",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-2-1A-5",
+          "Value & unit": "19580.09459355 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183-2",
+          "Value & unit": "2 g/cm3"
+        },
+        {
+          "Properties": "Melt Volume Flow Rate (MVR)",
+          "Test condition": "280°C/2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": "6 cm3/10 min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183-2",
+          "Value & unit": "2 g/cm³"
+        },
+        {
+          "Properties": "Melt Volume Flow Rate (MVR)",
+          "Test condition": "280°C/2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183-2",
+          "Value & unit": "16.6908 lb/gal"
+        },
+        {
+          "Properties": "Melt Volume Flow Rate (MVR)",
+          "Test condition": "280°C/2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    }
+  ]
+}

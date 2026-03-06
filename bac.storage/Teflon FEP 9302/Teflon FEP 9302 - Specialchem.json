@@ -1,0 +1,542 @@
+{
+  "Product Name": "Teflon™ FEP 9302",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Fluoropolymers",
+  "Supplier": "Chemours",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Copolymer| | Toughness, Good| | Moisture Absorption, Low| | Weather Resistance, Good| | Friction, Low| | Flexibility, Good| | Electrical Properties, Good| | ESCR, High (Stress Crack Resist.)| | Chemical resistance, Good",
+  "Chemical family": "Fluorinated Ethylene Propylene (FEP)",
+  "Conversion Mode": "Compression Molding|",
+  "Description": "Teflon™ FEP 9302 by Chemours is a copolymer of tetrafluoroethylene and hexafluoropropylene (FEP). Possesses good dielectric, non-stick & non-aging properties, good toughness, low coefficient of friction and moisture absorption. Exhibits low flammability, chemical inertness, good flexibility and high weather resistance. It is suitable for processing by melt extrusion & injection, compression and blow molding. Used in tubes, piping, linings, bellows, valves for chemical industry & jackets for wire and cable applications requiring stress crack resistance. Teflon™ FEP 9302 meets the U.S. Environmental Protection Agency (EPA) 2010/15 PFOA regulations and ASTM D 2116 type IV.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "U.S.(EPA)2010/15 PFOA"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 0.25 mm Film, Short Time",
+          "Test method": "IEC 60243",
+          "Value & unit": "> 100 kV/mm"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.00005"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.0007"
+        },
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.03"
+        },
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "2.03"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 0.25 mm Film, Short Time",
+          "Test method": "IEC 60243",
+          "Value & unit": "> 100 kV/mm"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.00005"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.0007"
+        },
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 0.25 mm Film, Short Time",
+          "Test method": "IEC 60243",
+          "Value & unit": "> 2540 V/mil"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.00005"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.0007"
+        },
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "At 1 GHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "",
+          "Test method": "UL 94",
+          "Value & unit": "V-0"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ISO 4589",
+          "Value & unit": "> 95 %"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ISO 4589",
+          "Value & unit": "> 95 %"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ISO 4589",
+          "Value & unit": "> 95 %"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Hardness, Shore D",
+          "Test condition": "",
+          "Test method": "ISO 868",
+          "Value & unit": "56"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 180",
+          "Value & unit": "No Break kJ/m2"
+        },
+        {
+          "Properties": "MIT Folding Endurance",
+          "Test condition": "At 0.20 mm, 8 mils film",
+          "Test method": "ASTM D2176",
+          "Value & unit": "100000 Cycles"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 12086",
+          "Value & unit": "325 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 12086",
+          "Value & unit": "30 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Hardness, Shore D",
+          "Test condition": "",
+          "Test method": "ISO 868",
+          "Value & unit": "56"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 180",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "MIT Folding Endurance",
+          "Test condition": "At 0.20 mm, 8 mils film",
+          "Test method": "ASTM D2176",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 12086",
+          "Value & unit": "325 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 12086",
+          "Value & unit": "30 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Hardness, Shore D",
+          "Test condition": "",
+          "Test method": "ISO 868",
+          "Value & unit": "56"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 180",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "MIT Folding Endurance",
+          "Test condition": "At 0.20 mm, 8 mils film",
+          "Test method": "ASTM D2176",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 12086",
+          "Value & unit": "325 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 12086",
+          "Value & unit": "4351.1321319 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Critical Shear Rate",
+          "Test condition": "At 372°C",
+          "Test method": "",
+          "Value & unit": "12 1/s"
+        },
+        {
+          "Properties": "Guide DDR Range",
+          "Test condition": "At Cable Extrusion",
+          "Test method": "",
+          "Value & unit": "3 - 8"
+        },
+        {
+          "Properties": "Guide DDR Range",
+          "Test condition": "At Jacket Extrusion",
+          "Test method": "",
+          "Value & unit": "20 - 60"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 372°C / 5kg",
+          "Test method": "ISO 12086",
+          "Value & unit": "3 g/10 min"
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "2.14"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 24 hr",
+          "Test method": "ASTM D570",
+          "Value & unit": "< 0.01 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Critical Shear Rate",
+          "Test condition": "At 372°C",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Guide DDR Range",
+          "Test condition": "At Cable Extrusion",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Guide DDR Range",
+          "Test condition": "At Jacket Extrusion",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 372°C / 5kg",
+          "Test method": "ISO 12086",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "2.14"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 24 hr",
+          "Test method": "ASTM D570",
+          "Value & unit": "< 0.01 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Critical Shear Rate",
+          "Test condition": "At 372°C",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Guide DDR Range",
+          "Test condition": "At Cable Extrusion",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Guide DDR Range",
+          "Test condition": "At Jacket Extrusion",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 372°C / 5kg",
+          "Test method": "ISO 12086",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "2.14"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 24 hr",
+          "Test method": "ASTM D570",
+          "Value & unit": "< 0.01 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Maximum Service Temperature, Air",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "205 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ASTM D4591, ASTM D3418",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Maximum Service Temperature, Air",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "205 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ASTM D4591, ASTM D3418",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Maximum Service Temperature, Air",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "401 °F"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ASTM D4591, ASTM D3418",
+          "Value & unit": "500 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

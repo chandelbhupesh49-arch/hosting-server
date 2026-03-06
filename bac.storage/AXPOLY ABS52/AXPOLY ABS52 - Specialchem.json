@@ -1,0 +1,191 @@
+{
+  "Product Name": "AXPOLY® r-ABS52 1009",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Acrylonitrile Butadiene Styrene (ABS)",
+  "Supplier": "Axion Polymers",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | RoHS| | REACH| | Post Consumer Recycled (PCR) Content| | Strength, Good| | Durable",
+  "Chemical family": null,
+  "Conversion Mode": "Injection Molding",
+  "Description": "AXPOLY® r-ABS52 1009 by Axion Polymers is a high performance, strong and durable acrylonitrile butadiene styrene (ABS) grade made from 100% recycled post-consumer automotive materials. Offers the end user drop-in replacement for virgin resin, sustainable 'closed loop' supply chain and huge savings in carbon footprint versus virgin polymers. Has stabile pricing - not linked to volatile oil market and cost down on polymer raw material. Designed for injection molding applications. Used in molded parts for motor vehicles. AXPOLY® r-ABS52 1009 complies with RoHS, REACH and meets with the ISO standards.",
+  "General Properties": {
+    "Certifications & Compliance": "ROHS REACH",
+    "Color": "Black"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "13 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "2100 MPa"
+        },
+        {
+          "Properties": "Impact Strength",
+          "Test condition": "",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "9 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ISO 527-2-50",
+          "Value & unit": "37 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "13 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "2100 MPa"
+        },
+        {
+          "Properties": "Impact Strength",
+          "Test condition": "",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "9 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ISO 527-2-50",
+          "Value & unit": "37 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "13 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "304579.249233 psi"
+        },
+        {
+          "Properties": "Impact Strength",
+          "Test condition": "",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "4.2795 ft-lb/in²"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ISO 527-2-50",
+          "Value & unit": "5366.39629601 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183-1",
+          "Value & unit": "1.05 g/cm3"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": "27 g/10 min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183-1",
+          "Value & unit": "1.05 g/cm³"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183-1",
+          "Value & unit": "8.76267 lb/gal"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C, 2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    }
+  ]
+}

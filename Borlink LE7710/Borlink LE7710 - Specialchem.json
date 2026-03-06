@@ -1,0 +1,378 @@
+{
+  "Product Name": "Borlink™ LE7710",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyethylene (PE)",
+  "Supplier": "Borealis",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Surface Finish, Excellent| | Odor, Low to None| | Conductive, Semi| | Crosslinkable",
+  "Chemical family": "Cross-linked Polyethylene (XLPE / PEX)",
+  "Conversion Mode": "Extrusion",
+  "Description": "Borlink™ LE7710 by Borealis is an odorless, crosslinkable polyethylene (XLPE) compound. It contains good distribution of carbon black and additives which offers smooth and clean semi-conductive screen. It provides excellent surface finish and outstanding output rates. It is designed for processing by extrusion method. Borlink™ LE7710 is recommended for semi-conductive screens in medium voltage (MV) AC power cables with rated voltages up to 36 kV. It complies with EC Regulation 1907/2006, WEEE, REACH and RoHS.",
+  "General Properties": {
+    "Appearance": "Solid",
+    "Certifications & Compliance": "EC Regulation 1907/2006, WEEE, REACH, RoHS",
+    "Color": "Black"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Change of Tensile Properties",
+          "Test condition": "168h, 135°C",
+          "Test method": "IEC 60811-401",
+          "Value & unit": "< 20 %"
+        }
+      ],
+      "section": "Aging properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Change of Tensile Properties",
+          "Test condition": "168h, 135°C",
+          "Test method": "IEC 60811-401",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Aging properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Change of Tensile Properties",
+          "Test condition": "168h, 135°C",
+          "Test method": "IEC 60811-401",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Aging properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "90°C",
+          "Test method": "ISO 3915",
+          "Value & unit": "< 1000 ohm-cm"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "23°C",
+          "Test method": "ISO 3915",
+          "Value & unit": "< 100 ohm-cm"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "90°C",
+          "Test method": "ISO 3915",
+          "Value & unit": "< 10 ohm-m"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "23°C",
+          "Test method": "ISO 3915",
+          "Value & unit": "< 1 ohm-m"
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "90°C",
+          "Test method": "ISO 3915",
+          "Value & unit": "< 10 ohm-m"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "23°C",
+          "Test method": "ISO 3915",
+          "Value & unit": "< 1 ohm-m"
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strain at Break",
+          "Test condition": "25mm/min",
+          "Test method": "ISO 527",
+          "Value & unit": "200 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "25mm/min",
+          "Test method": "ISO 527",
+          "Value & unit": "11 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strain at Break",
+          "Test condition": "25mm/min",
+          "Test method": "ISO 527",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "25mm/min",
+          "Test method": "ISO 527",
+          "Value & unit": "11 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strain at Break",
+          "Test condition": "25mm/min",
+          "Test method": "ISO 527",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "25mm/min",
+          "Test method": "ISO 527",
+          "Value & unit": "1595.41511503 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1135 kg/m3"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.135 g/cm³"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "9.472029 lb/gal"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Moisture Content",
+          "Test condition": "",
+          "Test method": "Karl Fischer-titration",
+          "Value & unit": "300 ppm"
+        }
+      ],
+      "section": "Processing properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Moisture Content",
+          "Test condition": "",
+          "Test method": "Karl Fischer-titration",
+          "Value & unit": "0.03 %"
+        }
+      ],
+      "section": "Processing properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Moisture Content",
+          "Test condition": "",
+          "Test method": "Karl Fischer-titration",
+          "Value & unit": "0.03 %"
+        }
+      ],
+      "section": "Processing properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "> 320 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "100 - 140 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "100 - 140 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "212 - 284 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+  "Product Name": "LEXAN™ Resin 945",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polycarbonate (PC)",
+  "Supplier": "SABIC",
+  "Availability": " Product Status:AVAILABILITY NOT CONFIRMED. The last time this product was checked, its availability could not be confirmed. If you have more information about its availability, please contact us AVAILABILITY NOT CONFIRMED. The last time this product was checked, its availability could not be confirmed. If you have more information about its availability, please contact us The last time this product was checked, its availability could not be confirmed. If you have more information about its availability, please contact us",
+  "Benefits": " | Dimensional stability, Good| | Impact Resistance, Good| | Amorphous| | Electrical Properties, Good| | Clarity, High| | Bromine Content, None| | Chlorine Content, None| | Flame retarded",
+  "Chemical family": null,
+  "Conversion Mode": "Injection Molding",
+  "Description": "LEXAN™ Resin 945 by SABIC is a non-filled, amorphous polycarbonate resin. Offers highly stable mechanical, electrical, optical and thermal properties. Is a non-chlorinated, non-brominated flame retardant grade with UL-94 V0 rating. Exhibits impact resistance, outstanding dimensional stability and good clarity. LEXAN™ Resin 945 is suitable for processing injection molding and used for general-purpose applications.",
+  "General Properties": {
+    "Color": "Opaque"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "Tungsten {PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": "7 PLC Code"
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "(UL) {PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": "2 PLC Code"
+        },
+        {
+          "Properties": "High Ampere Arc Ign, surface",
+          "Test condition": "{PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": "3 PLC Code"
+        },
+        {
+          "Properties": "High Voltage Arc Track Rate",
+          "Test condition": "{PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": "4 PLC Code"
+        },
+        {
+          "Properties": "Hot Wire Ignition",
+          "Test condition": "{PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": "2 PLC Code"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "Tungsten {PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "(UL) {PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High Ampere Arc Ign, surface",
+          "Test condition": "{PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High Voltage Arc Track Rate",
+          "Test condition": "{PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition",
+          "Test condition": "{PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "Tungsten {PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "(UL) {PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High Ampere Arc Ign, surface",
+          "Test condition": "{PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High Voltage Arc Track Rate",
+          "Test condition": "{PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition",
+          "Test condition": "{PLC}",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "94V-2 Flame Class Rating (3)",
+          "Test method": "UL 94",
+          "Value & unit": "0.8 mm"
+        },
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "94V-0 Flame Class Rating (3)",
+          "Test method": "UL 94",
+          "Value & unit": "1.14 mm"
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "960°C, passes at",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "1 mm"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "1.0 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "875 °C"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "23°C/50% relative humidity",
+          "Test method": "ISO 4589",
+          "Value & unit": "35 %"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "94V-2 Flame Class Rating (3)",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "94V-0 Flame Class Rating (3)",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "960°C, passes at",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "1.0 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "875 °C"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "23°C/50% relative humidity",
+          "Test method": "ISO 4589",
+          "Value & unit": "35 %"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "94V-2 Flame Class Rating (3)",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "94V-0 Flame Class Rating (3)",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "960°C, passes at",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "1.0 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "1607 °F"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "23°C/50% relative humidity",
+          "Test method": "ISO 4589",
+          "Value & unit": "35 %"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Instrumented Impact Total Energy",
+          "Test condition": "23°C/50% relative humidity",
+          "Test method": "ASTM D256",
+          "Value & unit": "748 cm-kgf"
+        }
+      ],
+      "section": "Impact properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Instrumented Impact Total Energy",
+          "Test condition": "23°C/50% relative humidity",
+          "Test method": "ASTM D256",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Impact properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Instrumented Impact Total Energy",
+          "Test condition": "23°C/50% relative humidity",
+          "Test method": "ASTM D256",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Impact properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "1.3 mm/min, 50 mm span",
+          "Test method": "ASTM D790",
+          "Value & unit": "23900 kgf/cm²"
+        },
+        {
+          "Properties": "Flexural Stress",
+          "Test condition": "Yield, 1.3 mm/min, 50 mm span",
+          "Test method": "ASTM D790",
+          "Value & unit": "1030 kgf/cm²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "81 cm-kgf/cm"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "23200 kgf/cm²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "Yield, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "6 %"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "Break, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "125 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "Break, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "660 kgf/cm²"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "Yield, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "630 kgf/cm²"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "1.3 mm/min, 50 mm span",
+          "Test method": "ASTM D790",
+          "Value & unit": "2343.78935 MPa"
+        },
+        {
+          "Properties": "Flexural Stress",
+          "Test condition": "Yield, 1.3 mm/min, 50 mm span",
+          "Test method": "ASTM D790",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "2275.1428 MPa"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "Yield, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "6 %"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "Break, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "125 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "Break, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "64.72389 MPa"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "Yield, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "61.781895 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "1.3 mm/min, 50 mm span",
+          "Test method": "ASTM D790",
+          "Value & unit": "339937.9050373 psi"
+        },
+        {
+          "Properties": "Flexural Stress",
+          "Test condition": "Yield, 1.3 mm/min, 50 mm span",
+          "Test method": "ASTM D790",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "329981.5647224 psi"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "Yield, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "6 %"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "Break, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "125 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "Break, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "9387.40658262 psi"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "Yield, Type I, 50 mm/min",
+          "Test method": "ASTM D638",
+          "Value & unit": "8960.70628341 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "Flow, 3.2 mm (5)",
+          "Test method": "SABIC Method",
+          "Value & unit": "0.6 - 0.8 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "300°C/1.2 kgf",
+          "Test method": "ASTM D1238",
+          "Value & unit": "10 g/10 min"
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.19"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "Flow, 3.2 mm (5)",
+          "Test method": "SABIC Method",
+          "Value & unit": "0.6 - 0.8 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "300°C/1.2 kgf",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.19"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "Flow, 3.2 mm (5)",
+          "Test method": "SABIC Method",
+          "Value & unit": "0.6 - 0.8 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "300°C/1.2 kgf",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.19"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "-40°C to 40°C, xflow",
+          "Test method": "ASTM E831",
+          "Value & unit": "6.66E-05 1/°C"
+        },
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "-40°C to 40°C, flow",
+          "Test method": "ASTM E831",
+          "Value & unit": "6.66E-05 1/°C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 66 psi (0.45 Mpa), Unannealed",
+          "Test method": "ASTM D648",
+          "Value & unit": "137 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 264 psi (1.80 Mpa), Unannealed",
+          "Test method": "ASTM D648",
+          "Value & unit": "126 °C"
+        },
+        {
+          "Properties": "UL RTI, Electrical",
+          "Test condition": "Electric",
+          "Test method": "UL 746",
+          "Value & unit": "130 °C"
+        },
+        {
+          "Properties": "UL RTI, Mechanical with Impact",
+          "Test condition": "Mechanical with Impact",
+          "Test method": "UL 746",
+          "Value & unit": "120 °C"
+        },
+        {
+          "Properties": "UL RTI, Mechanical without Impact",
+          "Test condition": "Mechanical without Impact",
+          "Test method": "UL 746",
+          "Value & unit": "130 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "143 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "-40°C to 40°C, xflow",
+          "Test method": "ASTM E831",
+          "Value & unit": "0.0666 µm/mm-°C"
+        },
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "-40°C to 40°C, flow",
+          "Test method": "ASTM E831",
+          "Value & unit": "0.0666 µm/mm-°C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 66 psi (0.45 Mpa), Unannealed",
+          "Test method": "ASTM D648",
+          "Value & unit": "137 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 264 psi (1.80 Mpa), Unannealed",
+          "Test method": "ASTM D648",
+          "Value & unit": "126 °C"
+        },
+        {
+          "Properties": "UL RTI, Electrical",
+          "Test condition": "Electric",
+          "Test method": "UL 746",
+          "Value & unit": "130 °C"
+        },
+        {
+          "Properties": "UL RTI, Mechanical with Impact",
+          "Test condition": "Mechanical with Impact",
+          "Test method": "UL 746",
+          "Value & unit": "120 °C"
+        },
+        {
+          "Properties": "UL RTI, Mechanical without Impact",
+          "Test condition": "Mechanical without Impact",
+          "Test method": "UL 746",
+          "Value & unit": "130 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "143 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "-40°C to 40°C, xflow",
+          "Test method": "ASTM E831",
+          "Value & unit": "0.0000466866 in/in-°F"
+        },
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "-40°C to 40°C, flow",
+          "Test method": "ASTM E831",
+          "Value & unit": "0.0000466866 in/in-°F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 66 psi (0.45 Mpa), Unannealed",
+          "Test method": "ASTM D648",
+          "Value & unit": "278.6 °F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 264 psi (1.80 Mpa), Unannealed",
+          "Test method": "ASTM D648",
+          "Value & unit": "258.8 °F"
+        },
+        {
+          "Properties": "UL RTI, Electrical",
+          "Test condition": "Electric",
+          "Test method": "UL 746",
+          "Value & unit": "266 °F"
+        },
+        {
+          "Properties": "UL RTI, Mechanical with Impact",
+          "Test condition": "Mechanical with Impact",
+          "Test method": "UL 746",
+          "Value & unit": "248 °F"
+        },
+        {
+          "Properties": "UL RTI, Mechanical without Impact",
+          "Test condition": "Mechanical without Impact",
+          "Test method": "UL 746",
+          "Value & unit": "266 °F"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "289.4 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "Product Name": "FLEXOMER™ DFDA-1137 NT 7",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyethylene (PE)",
+  "Supplier": "Dow",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | US FDA| | RoHS| | Toughness, Low Temperature| | Density, Low| | Molecular Wt., High| | Impact resistance, High| | Food contact approved| | Copolymer| | Elasticity, High| | Flexibility, High",
+  "Chemical family": "Very Low-Density Polyethylene (VLDPE)",
+  "Conversion Mode": "Extrusion|",
+  "Description": "FLEXOMER™ DFDA-1137 NT 7 by Dow is a high molecular weight, relatively narrow molecular weight distributed ethylene very low density polyethylene (VLDPE) copolymer grade. Contains processing aid additive. Exhibits high flexibility, excellent low temperature toughness and outstanding flex life characteristics. Possesses excellent impact strength resistance and elasticity and exceptional performance differentiation and compounding versatility and provides chemical stability. Designed for blow molding and extrusion applications. Can act as a blending component to modify and improve the physical properties of high pressure and linear low density polyethylene resins. FLEXOMER™ DFDA-1137 NT 7 is recommended for flexible hose and tube applications and for blow molding small, squeezable bottles. Complies with U.S. FDA 21 CFR 177.1520 (c) 3.1a, EU, No 10/2011, Canadian HPFB No Objection and EU Directive 2011/65/EU (RoHS).",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "EU, No 10/2011 RoHS",
+    "Food Contact Approval": "Yes"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "1% Secant Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "117 MPa"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "900 %"
+        },
+        {
+          "Properties": "Hardness, Shore A",
+          "Test condition": "",
+          "Test method": "ASTM D2240",
+          "Value & unit": "94"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "19.3 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "1% Secant Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "117 MPa"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "900 %"
+        },
+        {
+          "Properties": "Hardness, Shore A",
+          "Test condition": "",
+          "Test method": "ASTM D2240",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "19.3 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "1% Secant Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "16969.41531441 psi"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "900 %"
+        },
+        {
+          "Properties": "Hardness, Shore A",
+          "Test condition": "",
+          "Test method": "ASTM D2240",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "2799.228338189 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.905 g/cm3"
+        },
+        {
+          "Properties": "Density, Base Resin",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.905 g/cm3"
+        },
+        {
+          "Properties": "Environmental Stress Cracking Resistance (ESCR)",
+          "Test condition": "F50",
+          "Test method": "ASTM D1693-A",
+          "Value & unit": "> 500 h"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C, 2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": "1 g/10 min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.905 g/cm³"
+        },
+        {
+          "Properties": "Density, Base Resin",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.905 g/cm³"
+        },
+        {
+          "Properties": "Environmental Stress Cracking Resistance (ESCR)",
+          "Test condition": "F50",
+          "Test method": "ASTM D1693-A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C, 2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "7.552587 lb/gal"
+        },
+        {
+          "Properties": "Density, Base Resin",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "7.552587 lb/gal"
+        },
+        {
+          "Properties": "Environmental Stress Cracking Resistance (ESCR)",
+          "Test condition": "F50",
+          "Test method": "ASTM D1693-A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C, 2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Brittleness Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D746",
+          "Value & unit": "< -100 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "Differential Scanning Calorimetry",
+          "Test method": "Dow Method",
+          "Value & unit": "118 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "86.1 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Brittleness Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "Differential Scanning Calorimetry",
+          "Test method": "Dow Method",
+          "Value & unit": "118 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "86.1 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Brittleness Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "Differential Scanning Calorimetry",
+          "Test method": "Dow Method",
+          "Value & unit": "244.4 °F"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "186.98 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

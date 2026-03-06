@@ -1,0 +1,471 @@
+{
+  "Product Name": "KEPAMID® 2330GFH",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyamide (PA) / Nylon",
+  "Supplier": "KPAC",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Oil Resistant| | Thermal Stability, Good| | Friction, High| | Extinguishing, Self| | Wear resistance, Good| | Stiffness, High| | Dimensional stability, Good| | Processability, Good| | Heat Resistance, High| | Filled, Glass Fiber| | Chemical resistance, Good",
+  "Chemical family": "PA 66 (Nylon 66)",
+  "Conversion Mode": "Injection Molding",
+  "Description": "KEPAMID® 2330GFH is a thermal-stabilized Polyamide 66 (PA66) grade reinforced with 30% glass fibers. Offers thermal properties with long term heat resistance between 80°C and 140°C. Possesses strong mechanical properties, impact strength, easy processablity and high stiffness. Exhibits relatively high moisture absorption rate, self-extinguishing characteristics, dimensional stability, chemical- and oil resistance. Shows good resistance to friction and wear. Is suitable for processing by injection molding. Used in automotive applications like radiator tank, motor disc, oil filler bottom-, alternator cover, electrical & electronics like switch, connector and industrial parts. Is a RoHS-compliant grade.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "RoHS Compliant",
+    "Color": "Colors available"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "3.7"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": "1015 ohm·cm"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "",
+          "Test method": "UL 94",
+          "Value & unit": "HB Class"
+        },
+        {
+          "Properties": "Flash Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "399 °C"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flash Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "399 °C"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flash Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "750.2 °F"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "9000 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "285 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell",
+          "Test condition": "R-Scale",
+          "Test method": "ISO 2039-2",
+          "Value & unit": "121"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179",
+          "Value & unit": "12 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "at Break, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "3 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ISO 527",
+          "Value & unit": "195 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "9000 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "285 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell",
+          "Test condition": "R-Scale",
+          "Test method": "ISO 2039-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179",
+          "Value & unit": "12 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "at Break, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "3 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ISO 527",
+          "Value & unit": "195 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "1305339.6396 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "41335.75525305 psi"
+        },
+        {
+          "Properties": "Hardness, Rockwell",
+          "Test condition": "R-Scale",
+          "Test method": "ISO 2039-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179",
+          "Value & unit": "5.706 ft-lb/in²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "at Break, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "3 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ISO 527",
+          "Value & unit": "28282.35885735 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.36"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.7 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.36"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.7 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.36"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.7 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 66 psi (0.45 Mpa), Unannealed",
+          "Test method": "ISO 75-2-B",
+          "Value & unit": "260 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 264 psi (1.80 Mpa), Unannealed",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "255 °C"
+        },
+        {
+          "Properties": "Ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "530 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "10°C/min",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 66 psi (0.45 Mpa), Unannealed",
+          "Test method": "ISO 75-2-B",
+          "Value & unit": "260 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 264 psi (1.80 Mpa), Unannealed",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "255 °C"
+        },
+        {
+          "Properties": "Ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "10°C/min",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 66 psi (0.45 Mpa), Unannealed",
+          "Test method": "ISO 75-2-B",
+          "Value & unit": "500 °F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 264 psi (1.80 Mpa), Unannealed",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "491 °F"
+        },
+        {
+          "Properties": "Ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "10°C/min",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "500 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

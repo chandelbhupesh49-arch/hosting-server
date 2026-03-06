@@ -1,0 +1,579 @@
+{
+  "Product Name": "KOCETAL® K300LO",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyacetal, Polyoxymethylene (POM)",
+  "Supplier": "Kolon ENP",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Emissions, Low| | Dimensional stability, Good| | Odor, Low to None| | Stiffness, High| | Strength, Good| | Friction, Low| | Crystalinity, High| | Copolymer| | Heat Resistance, High| | Creep Resistance, Good| | Chemical resistance, Good",
+  "Chemical family": "POM Copolymer",
+  "Conversion Mode": "Injection Molding",
+  "Description": "KOCETAL® K300LO by Kolon ENP is a medium viscosity polyacetal polyoxymethylene copolymer grade. Possesses good mechanical strength, high stiffness, low odor and good dimensional stability. Provides low emission of formaldehyde, high crystalinity and good toughness. Exhibits heat-, friction-, chemical-, creep- and wear resistance. Is suitable for processing by injection molding. Used in havc switch shaft & cam, lumber support, gears, roller, cars, office equipment and living materials. Recommended for automotive, electrical/electronics, agriculture and buildings & constructions industries. KOCETAL® K300LO complies with RoHS, ISO 9001, ISO/TS 16949, ISO 14001 and KS I 7001/7002 certificates.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "RoHS ISO 9001 ISO/TS 16949 ISO 14001 KS I 7001/7002",
+    "Color": "Natural"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "",
+          "Test method": "ASTM D150",
+          "Value & unit": "3.7"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "",
+          "Test method": "IEC 60243",
+          "Value & unit": "19 kV/mm"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "106 Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "0.006"
+        },
+        {
+          "Properties": "Surface Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": "1 x 1016 ohm"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": "1 x 1014 ohm-cm"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "",
+          "Test method": "ASTM D150",
+          "Value & unit": "3.7"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "",
+          "Test method": "IEC 60243",
+          "Value & unit": "19 kV/mm"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "106 Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "0.006"
+        },
+        {
+          "Properties": "Surface Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "",
+          "Test method": "ASTM D150",
+          "Value & unit": "3.7"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "",
+          "Test method": "IEC 60243",
+          "Value & unit": "482.6 V/mil"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "106 Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "0.006"
+        },
+        {
+          "Properties": "Surface Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating (UL 94)",
+          "Test condition": "0.8 mm",
+          "Test method": "UL 94",
+          "Value & unit": "HB"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating (UL 94)",
+          "Test condition": "0.8 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating (UL 94)",
+          "Test condition": "0.8 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "2650 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "83 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell M",
+          "Test condition": "",
+          "Test method": "ISO 2039-1",
+          "Value & unit": "82"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "23°C",
+          "Test method": "ISO 179/1eA 2",
+          "Value & unit": "6.5 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "62 J/m"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "30 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "64 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "2650 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "83 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell M",
+          "Test condition": "",
+          "Test method": "ISO 2039-1",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "23°C",
+          "Test method": "ISO 179/1eA 2",
+          "Value & unit": "6.5 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "62 J/m"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "30 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "64 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "384350.0049845 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "12038.13223159 psi"
+        },
+        {
+          "Properties": "Hardness, Rockwell M",
+          "Test condition": "",
+          "Test method": "ISO 2039-1",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "23°C",
+          "Test method": "ISO 179/1eA 2",
+          "Value & unit": "3.09075 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "1.1594 ft-lb/in"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "30 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "9282.41521472 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "",
+          "Test method": "ISO 294",
+          "Value & unit": "2"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C/2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": "9 g/10 min"
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.41"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.22 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "",
+          "Test method": "ISO 294",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C/2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.41"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.22 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "",
+          "Test method": "ISO 294",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C/2.16 kg",
+          "Test method": "ISO 1133",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.41"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.22 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "",
+          "Test method": "ASTM D696",
+          "Value & unit": "2.5 x 10-5 cm/cm-°C"
+        },
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "158 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "110 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ISO 11357-1",
+          "Value & unit": "166 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "162 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "",
+          "Test method": "ASTM D696",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "158 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "110 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ISO 11357-1",
+          "Value & unit": "166 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "162 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "",
+          "Test method": "ASTM D696",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "316.4 °F"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "230 °F"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ISO 11357-1",
+          "Value & unit": "330.8 °F"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525, ISO 306",
+          "Value & unit": "323.6 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

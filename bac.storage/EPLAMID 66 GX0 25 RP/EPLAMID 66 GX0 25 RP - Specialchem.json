@@ -1,0 +1,506 @@
+{
+  "Product Name": "EPLAMID 66 GX0 25 RP Q1C5B601",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyamide (PA) / Nylon",
+  "Supplier": "Epsan",
+  "Availability": " Product Status:AVAILABILITY NOT CONFIRMED. The last time this product was checked, its availability could not be confirmed. If you have more information about its availability, please contact us AVAILABILITY NOT CONFIRMED. The last time this product was checked, its availability could not be confirmed. If you have more information about its availability, please contact us The last time this product was checked, its availability could not be confirmed. If you have more information about its availability, please contact us",
+  "Benefits": " | RoHS| | Filled, Glass Fiber| | Heat stabilized| | Flame retarded, Halogen free",
+  "Chemical family": "PA 66 (Nylon 66)",
+  "Conversion Mode": "Injection Molding",
+  "Description": "EPLAMID 66 GX0 25 RP Q1C5B601 by Epsan is a heat stabilized polyamide 66 (Nylon 66 (PA 66)) grade, reinforced with 25% glass fiber. Is a red phosphorous based, halogen free flame retardant grade. Shows very good performance and high electrical demanding application. Designed for injection molding process. EPLAMID 66 GX0 25 RP Q1C5B601 complies with RoHS derivatives and UL94 V0 Flame Rating.",
+  "General Properties": {
+    "Appearance": "Granules",
+    "Certifications & Compliance": "RoHS UL 94 V-0 Flame Rating"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "Solution A",
+          "Test method": "EN 60112",
+          "Value & unit": "600 V"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "Solution A",
+          "Test method": "EN 60112",
+          "Value & unit": "600 V"
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "Solution A",
+          "Test method": "EN 60112",
+          "Value & unit": "600 V"
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "0.8 mm; 23 ± 2°C, 45-55 % RH",
+          "Test method": "EN 60695-11-10 / UL-94",
+          "Value & unit": "V0"
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "0.8 mm; 23 ± 2°C, 45-55 % RH",
+          "Test method": "EN 60695-2-12",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "0.8 mm; 23 ± 2°C, 45-55 % RH",
+          "Test method": "EN 60695-2-13",
+          "Value & unit": "775 °C"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "0.8 mm; 23 ± 2°C, 45-55 % RH",
+          "Test method": "EN 60695-11-10 / UL-94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "0.8 mm; 23 ± 2°C, 45-55 % RH",
+          "Test method": "EN 60695-2-12",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "0.8 mm; 23 ± 2°C, 45-55 % RH",
+          "Test method": "EN 60695-2-13",
+          "Value & unit": "775 °C"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame rating (UL 94)",
+          "Test condition": "0.8 mm; 23 ± 2°C, 45-55 % RH",
+          "Test method": "EN 60695-11-10 / UL-94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "0.8 mm; 23 ± 2°C, 45-55 % RH",
+          "Test method": "EN 60695-2-12",
+          "Value & unit": "1760 °F"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "0.8 mm; 23 ± 2°C, 45-55 % RH",
+          "Test method": "EN 60695-2-13",
+          "Value & unit": "1427 °F"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "2 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 178",
+          "Value & unit": "8700 N/mm2"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "2 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 178",
+          "Value & unit": "245 N/mm2"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "8 kJ/m2"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "7 kJ/m2"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "1 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 527-2",
+          "Value & unit": "9400 N/mm2"
+        },
+        {
+          "Properties": "Tensile Strain at Break",
+          "Test condition": "50 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 527-2",
+          "Value & unit": "2 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "50 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 527-2",
+          "Value & unit": "150 N/mm2"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "2 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 178",
+          "Value & unit": "8700 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "2 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 178",
+          "Value & unit": "245 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "8 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "7 kJ/m²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "1 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 527-2",
+          "Value & unit": "9400 MPa"
+        },
+        {
+          "Properties": "Tensile Strain at Break",
+          "Test condition": "50 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 527-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "50 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 527-2",
+          "Value & unit": "150 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "2 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 178",
+          "Value & unit": "1261828.3183 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "2 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 178",
+          "Value & unit": "35534.24574385 psi"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "3.804 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "3.3285 ft-lb/in²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "1 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 527-2",
+          "Value & unit": "1363354.7347 psi"
+        },
+        {
+          "Properties": "Tensile Strain at Break",
+          "Test condition": "50 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 527-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "50 mm/min ( 23°C ), 45-55 % RH",
+          "Test method": "ISO 527-2",
+          "Value & unit": "21755.6606595 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "23°C, 45-55 % RH",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.39 g/cm3"
+        },
+        {
+          "Properties": "Determination of Water Content",
+          "Test condition": "23 ± 2°C, 45-55 % RH",
+          "Test method": "ISO 15512",
+          "Value & unit": "0.2 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Normal",
+          "Test condition": "(3 mm), 23 ± 2°C, 45-55 % RH",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.3 - 0.5 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "23°C, 45-55 % RH",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.39 g/cm³"
+        },
+        {
+          "Properties": "Determination of Water Content",
+          "Test condition": "23 ± 2°C, 45-55 % RH",
+          "Test method": "ISO 15512",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Normal",
+          "Test condition": "(3 mm), 23 ± 2°C, 45-55 % RH",
+          "Test method": "ISO 294-4",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "23°C, 45-55 % RH",
+          "Test method": "ISO 1183",
+          "Value & unit": "11.600106 lb/gal"
+        },
+        {
+          "Properties": "Determination of Water Content",
+          "Test condition": "23 ± 2°C, 45-55 % RH",
+          "Test method": "ISO 15512",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Normal",
+          "Test condition": "(3 mm), 23 ± 2°C, 45-55 % RH",
+          "Test method": "ISO 294-4",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "HDT/A 120°C/h 1.8 Mpa, 45-55 % RH",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "240 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "HDT/B 120°C/h 0.45 Mpa, 45-55 % RH",
+          "Test method": "ISO 75-2-B",
+          "Value & unit": "245 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "23 ± 2°C, 45-55 % RH",
+          "Test method": "ISO 3146",
+          "Value & unit": "260 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "VICAT/B, 50 N",
+          "Test method": "ISO 306-B50",
+          "Value & unit": "250 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "HDT/A 120°C/h 1.8 Mpa, 45-55 % RH",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "240 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "HDT/B 120°C/h 0.45 Mpa, 45-55 % RH",
+          "Test method": "ISO 75-2-B",
+          "Value & unit": "245 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "23 ± 2°C, 45-55 % RH",
+          "Test method": "ISO 3146",
+          "Value & unit": "260 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "VICAT/B, 50 N",
+          "Test method": "ISO 306-B50",
+          "Value & unit": "250 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "HDT/A 120°C/h 1.8 Mpa, 45-55 % RH",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "464 °F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "HDT/B 120°C/h 0.45 Mpa, 45-55 % RH",
+          "Test method": "ISO 75-2-B",
+          "Value & unit": "473 °F"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "23 ± 2°C, 45-55 % RH",
+          "Test method": "ISO 3146",
+          "Value & unit": "500 °F"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "VICAT/B, 50 N",
+          "Test method": "ISO 306-B50",
+          "Value & unit": "482 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

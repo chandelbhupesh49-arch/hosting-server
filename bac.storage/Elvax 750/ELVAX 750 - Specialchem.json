@@ -1,0 +1,158 @@
+{
+  "Product Name": "ELVAX™ 750",
+  "Product Type": "Resins",
+  "Product Family": "Ethylene Co-terpolymers - Solids (EVA, EMA)",
+  "Supplier": "Dow",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": "-",
+  "Chemical family": "Ethylene Vinyl Acetates (EVA)",
+  "Conversion Mode": "-",
+  "Description": "Ethylene-vinyl acetate copolymer. Used in adhesives and sealants.",
+  "General Properties": {
+    "Chemical Composition:": "Ethylene-vinyl acetate copolymer",
+    "Food Contact Approval": "Yes"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "0.93 g/cm3"
+        },
+        {
+          "Properties": "Maximum Processing Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "230 °C"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "7 dg/min"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "98 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "75 °C"
+        },
+        {
+          "Properties": "Vinyl acetate",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "9 %"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "0.93 g/cm³"
+        },
+        {
+          "Properties": "Maximum Processing Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "98 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "75 °C"
+        },
+        {
+          "Properties": "Vinyl acetate",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "7.761222 lb/gal"
+        },
+        {
+          "Properties": "Maximum Processing Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "208.4 °F"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "167 °F"
+        },
+        {
+          "Properties": "Vinyl acetate",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    }
+  ]
+}

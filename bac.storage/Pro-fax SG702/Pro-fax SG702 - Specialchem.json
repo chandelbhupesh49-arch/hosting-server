@@ -1,0 +1,417 @@
+{
+  "Product Name": "Pro-fax SG702",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polypropylene (PP)",
+  "Supplier": "LyondellBasell",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | US FDA| | RoHS| | Impact Resistance, Low Temp.| | Insulating, Electrically| | Food contact approved| | Copolymer| | Gel, Low",
+  "Chemical family": "Impact Copolymer PP",
+  "Conversion Mode": "Injection Molding",
+  "Description": "Pro-fax SG702 is a high impact polypropylene (PP) copolymer grade by LyondellBasell. Exhibits good impact resistance at low temperatures. Pro-fax SG702 is suitable for thin wall injection molding applications like automotive parts, interior applications, sports, leisure and toys. Complies with EU Regulation 1935/2004/EC, 2023/2006/EC, 10/2011/EC, 94/62/EC, 1907/2006/EC and 453/2010/EC, FDA criteria- 21 CFR 177.1520(a) (3) (i) & (c) 3.1a and RoHS.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "RoHS EU Regulation: 1935/2004/EC 2023/2006/EC 10/2011/EC 94/62/EC 1907/2006/EC 453/2010/EC",
+    "Food Contact Approval": "Yes"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Auto-ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "> 300 °C"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Auto-ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "> 300 °C"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Auto-ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "> 572 °F"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "970 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At -40°C",
+          "Test method": "ISO 179",
+          "Value & unit": "2.9 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 179",
+          "Value & unit": "16 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 180",
+          "Value & unit": "42 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At -40°C",
+          "Test method": "ISO 180",
+          "Value & unit": "5 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Yield, 23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "6 %"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "970 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At -40°C",
+          "Test method": "ISO 179",
+          "Value & unit": "2.9 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 179",
+          "Value & unit": "16 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 180",
+          "Value & unit": "42 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At -40°C",
+          "Test method": "ISO 180",
+          "Value & unit": "5 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Yield, 23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "6 %"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "140686.6055981 psi"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At -40°C",
+          "Test method": "ISO 179",
+          "Value & unit": "1.37895 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 179",
+          "Value & unit": "7.608 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 180",
+          "Value & unit": "19.971 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At -40°C",
+          "Test method": "ISO 180",
+          "Value & unit": "2.3775 ft-lb/in²"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Yield, 23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "6 %"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "20 MPa"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "20 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-1,-2",
+          "Value & unit": "2900.7547546 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "At 23°C, Method A",
+          "Test method": "ISO 1183",
+          "Value & unit": "0.9 g/cm3"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 230°C, 2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": "18 g/10 min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "At 23°C, Method A",
+          "Test method": "ISO 1183",
+          "Value & unit": "0.9 g/cm³"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 230°C, 2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "At 23°C, Method A",
+          "Test method": "ISO 1183",
+          "Value & unit": "7.51086 lb/gal"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 230°C, 2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 1.80 MPa",
+          "Test method": "ISO 75-B-1,-2",
+          "Value & unit": "49 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 0.45 MPa",
+          "Test method": "ISO 75-B-1,-2",
+          "Value & unit": "71 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "50 - 170 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 1.80 MPa",
+          "Test method": "ISO 75-B-1,-2",
+          "Value & unit": "49 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 0.45 MPa",
+          "Test method": "ISO 75-B-1,-2",
+          "Value & unit": "71 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "50 - 170 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 1.80 MPa",
+          "Test method": "ISO 75-B-1,-2",
+          "Value & unit": "120.2 °F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 0.45 MPa",
+          "Test method": "ISO 75-B-1,-2",
+          "Value & unit": "159.8 °F"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "122 - 338 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

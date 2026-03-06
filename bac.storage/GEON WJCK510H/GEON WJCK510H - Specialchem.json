@@ -1,0 +1,377 @@
+{
+  "Product Name": "Geon™ Vinyl Wire & Cable WJCK510H",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyvinyl Chloride (PVC)",
+  "Supplier": "GEON Performance Solutions",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Oil Resistant| | Flexibility, Good| | Flame retarded",
+  "Chemical family": "Flexible PVC (PVC-P)",
+  "Conversion Mode": "Extrusion|",
+  "Description": "Geon™ Vinyl Wire & Cable WJCK510H by GEON Performance Solutions is a flame retardant, flexible polyvinyl chloride (PVC, Flexible) grade, exhibiting oil resistance. Designed for extrusion coating process. Geon™ Vinyl Wire & Cable WJCK510H is recommended for wire & cable applications such as cable jacketing. Complies with RoHS.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "RoHS"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Retention of Tensile Elongation",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "62 %"
+        },
+        {
+          "Properties": "Retention of Tensile Strength",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "130 %"
+        }
+      ],
+      "section": "Aging properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Retention of Tensile Elongation",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Retention of Tensile Strength",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Aging properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Retention of Tensile Elongation",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Retention of Tensile Strength",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Aging properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ASTM D2863",
+          "Value & unit": "29 %"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ASTM D2863",
+          "Value & unit": "29 %"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ASTM D2863",
+          "Value & unit": "29 %"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "Type IV, 20 in/min (510 mm/min)",
+          "Test method": "ASTM D638",
+          "Value & unit": "410 %"
+        },
+        {
+          "Properties": "Hardness, Shore A",
+          "Test condition": "At 15s",
+          "Test method": "ASTM D2240",
+          "Value & unit": "69"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "Type IV, 20 in/min (510 mm/min)",
+          "Test method": "ASTM D638",
+          "Value & unit": "410 %"
+        },
+        {
+          "Properties": "Hardness, Shore A",
+          "Test condition": "At 15s",
+          "Test method": "ASTM D2240",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "Type IV, 20 in/min (510 mm/min)",
+          "Test method": "ASTM D638",
+          "Value & unit": "410 %"
+        },
+        {
+          "Properties": "Hardness, Shore A",
+          "Test condition": "At 15s",
+          "Test method": "ASTM D2240",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "Type IV, 20 in/min (510 mm/min)",
+          "Test method": "ASTM D638",
+          "Value & unit": "15.2 MPa"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "Type IV, 20 in/min (510 mm/min)",
+          "Test method": "ASTM D638",
+          "Value & unit": "15.2 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "Type IV, 20 in/min (510 mm/min)",
+          "Test method": "ASTM D638",
+          "Value & unit": "2204.573613496 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.39"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.39"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.39"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Brittleness Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D746",
+          "Value & unit": "-50 °C"
+        },
+        {
+          "Properties": "UL Temperature Rating",
+          "Test condition": "90'C CSA Rated",
+          "Test method": "CSA",
+          "Value & unit": "90 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Brittleness Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D746",
+          "Value & unit": "-50 °C"
+        },
+        {
+          "Properties": "UL Temperature Rating",
+          "Test condition": "90'C CSA Rated",
+          "Test method": "CSA",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Brittleness Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D746",
+          "Value & unit": "-58 °F"
+        },
+        {
+          "Properties": "UL Temperature Rating",
+          "Test condition": "90'C CSA Rated",
+          "Test method": "CSA",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

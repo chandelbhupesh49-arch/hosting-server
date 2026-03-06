@@ -1,0 +1,918 @@
+{
+  "Product Name": "Starflam® 366H NT0708",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyamide (PA) / Nylon",
+  "Supplier": "Ascend Performance Materials",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | RoHS| | Halogen-free| | Unfilled| | Thermal Stability, Good| | Heat stabilized| | Mold Release, Good| | Ignition Resistant| | Heat Aging Resistance, Good| | Lubricated| | Flame retarded, Halogen free| | Electrical Properties, Good| | Corrosion Resistance, Good| | Chemical resistance, Good",
+  "Chemical family": "PA 66 (Nylon 66)",
+  "Conversion Mode": "Injection Molding",
+  "Description": "Starflam® 366H NT0708 by Ascend Performance Materials is a lubricated, non-halogenated flame retardant, unreinforced polyamide 66 (PA 66) compound that offers outstanding RTI electrical performance of 150°C. It exhibits good mold release, thermal stability, chemical-, corrosion-, heat aging-, ignition resistance. It is suitable for processing by injection molding. It is used in automotives, cable glands, electrical connectors, terminal block power management. Starflam® 366H NT0708 complies with Tesla TM-1006-30100V automotive specifications, UL File Number E70062 and V-0 flame rating.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "RoHS Tesla TM-1006-30100V UL File Number E70062",
+    "Color": "Natural"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "At 3.00 mm",
+          "Test method": "ASTM D495",
+          "Value & unit": "5"
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "At 3.00 mm",
+          "Test method": "IEC 60112",
+          "Value & unit": "600 V"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60243",
+          "Value & unit": "30 kV/mm"
+        },
+        {
+          "Properties": "High Amp Arc Ignition (HAI)",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "> 120 s"
+        },
+        {
+          "Properties": "High-Voltage Arc Tracking Rate (HVTR)",
+          "Test condition": "",
+          "Test method": "UL 746",
+          "Value & unit": "0 - 10 mm/min"
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 0.400 mm",
+          "Test method": "UL 746",
+          "Value & unit": "7 - 14 s"
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 0.750, 1.50 mm",
+          "Test method": "UL 746",
+          "Value & unit": "15 - 29 s"
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "60 - 119 s"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60093",
+          "Value & unit": "1x107 ohm-m"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "At 3.00 mm",
+          "Test method": "ASTM D495",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "At 3.00 mm",
+          "Test method": "IEC 60112",
+          "Value & unit": "600 V"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60243",
+          "Value & unit": "30 kV/mm"
+        },
+        {
+          "Properties": "High Amp Arc Ignition (HAI)",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High-Voltage Arc Tracking Rate (HVTR)",
+          "Test condition": "",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 0.400 mm",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 0.750, 1.50 mm",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "At 3.00 mm",
+          "Test method": "ASTM D495",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "At 3.00 mm",
+          "Test method": "IEC 60112",
+          "Value & unit": "600 V"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60243",
+          "Value & unit": "762 V/mil"
+        },
+        {
+          "Properties": "High Amp Arc Ignition (HAI)",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High-Voltage Arc Tracking Rate (HVTR)",
+          "Test condition": "",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 0.400 mm",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 0.750, 1.50 mm",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "At 1.00 mm",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "",
+          "Value & unit": "V-0"
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 0.400, 0.750 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 3.00 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "775 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 1.50 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "800 °C"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "EN ISO 4589-2",
+          "Value & unit": "33 %"
+        },
+        {
+          "Properties": "Smoke Density",
+          "Test condition": "Ds Max",
+          "Test method": "EN ISO 5659-2",
+          "Value & unit": "135"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 0.400, 0.750 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 3.00 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "775 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 1.50 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "800 °C"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "EN ISO 4589-2",
+          "Value & unit": "33 %"
+        },
+        {
+          "Properties": "Smoke Density",
+          "Test condition": "Ds Max",
+          "Test method": "EN ISO 5659-2",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "IEC 60695-2-12",
+          "Value & unit": "1760 °F"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 0.400, 0.750 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "1760 °F"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 3.00 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "1427 °F"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 1.50 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "1472 °F"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "EN ISO 4589-2",
+          "Value & unit": "33 %"
+        },
+        {
+          "Properties": "Smoke Density",
+          "Test condition": "Ds Max",
+          "Test method": "EN ISO 5659-2",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "3800 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "109 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C, -30°C, -40°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "3 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C, -30°C, -40°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "6 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At -40°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "69 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At 23°C, -30°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "72 kJ/m²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "4000 MPa"
+        },
+        {
+          "Properties": "Poisson's Ratio",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "0.4"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Yield, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "4 %"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "7 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "84 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "3800 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "109 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C, -30°C, -40°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "3 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C, -30°C, -40°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "6 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At -40°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "69 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At 23°C, -30°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "72 kJ/m²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "4000 MPa"
+        },
+        {
+          "Properties": "Poisson's Ratio",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Yield, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "4 %"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "7 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "84 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "551143.403374 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "15809.11341257 psi"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C, -30°C, -40°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "1.4265 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 23°C, -30°C, -40°C",
+          "Test method": "ISO 180/1A",
+          "Value & unit": "2.853 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At -40°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "32.8095 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "At 23°C, -30°C",
+          "Test method": "ISO 179/1eU",
+          "Value & unit": "34.236 ft-lb/in²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "580150.95092 psi"
+        },
+        {
+          "Properties": "Poisson's Ratio",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Yield, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "4 %"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break, 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "7 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "12183.16996932 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "86 MPa"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "86 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527-2",
+          "Value & unit": "12473.24544478 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.17 g/cm³"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.9 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "1.2 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At Equilibrium, 23°C, 50% RH",
+          "Test method": "ISO 62",
+          "Value & unit": "2.3 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.8 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.17 g/cm³"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.9 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "1.2 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At Equilibrium, 23°C, 50% RH",
+          "Test method": "ISO 62",
+          "Value & unit": "2.3 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.8 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "9.764118 lb/gal"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.9 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 23°C, 2.00 mm",
+          "Test method": "ISO 294-4",
+          "Value & unit": "1.2 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At Equilibrium, 23°C, 50% RH",
+          "Test method": "ISO 62",
+          "Value & unit": "2.3 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.8 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 1.80 MPa",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "80 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 0.46 MPa",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "227 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "262 °C"
+        },
+        {
+          "Properties": "UL RTI, Electrical",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "150 °C"
+        },
+        {
+          "Properties": "UL RTI, Mechanical with Impact",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "110 °C"
+        },
+        {
+          "Properties": "UL RTI, Mechanical without Impact",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "130 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 1.80 MPa",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "80 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 0.46 MPa",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "227 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "262 °C"
+        },
+        {
+          "Properties": "UL RTI, Electrical",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "150 °C"
+        },
+        {
+          "Properties": "UL RTI, Mechanical with Impact",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "110 °C"
+        },
+        {
+          "Properties": "UL RTI, Mechanical without Impact",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "130 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 1.80 MPa",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "176 °F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 0.46 MPa",
+          "Test method": "ISO 75-2A",
+          "Value & unit": "440.6 °F"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "503.6 °F"
+        },
+        {
+          "Properties": "UL RTI, Electrical",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "302 °F"
+        },
+        {
+          "Properties": "UL RTI, Mechanical with Impact",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "230 °F"
+        },
+        {
+          "Properties": "UL RTI, Mechanical without Impact",
+          "Test condition": "At 0.400, 0.750, 1.50, 3.00 mm",
+          "Test method": "UL 746",
+          "Value & unit": "266 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

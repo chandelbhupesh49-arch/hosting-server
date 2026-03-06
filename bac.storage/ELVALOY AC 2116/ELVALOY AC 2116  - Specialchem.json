@@ -1,0 +1,161 @@
+{
+  "Product Name": "ELVALOY™ AC 2116 Acrylate Copolymer",
+  "Product Type": "Additives",
+  "Product Family": "Coupling Agents / Compatibilizers",
+  "Supplier": "Dow",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Food Contact Approved| | TSCA| | WEEE| | RoHS| | US FDA",
+  "Chemical family": "Polymerics",
+  "Conversion Mode": "Blown Film Extrusion|",
+  "Description": "ELVALOY™ AC 2116 Acrylate Copolymer by Dow acts as a compatibilizer. It offers higher thermal stability versus EVA at similar comonomer content and no corrosive by-products versus EVA. It exhibits enhanced dispersion and distribution of functional fillers. It provides compatibility with PE recycling streams, polar and non-polar resins. It is easily processed on standard equipment used for low density polyethylene. It is suitable for processing by coextrusion, blown- and cast film extrusion. It is recommended for plastic compounding, waterproofing membranes, wire and cable systems. ELVALOY™ AC 2116 Acrylate Copolymer complies with TSCA, EU Directive 2011/65/EU (RoHS), EU Directive 2012/19/EU (WEEE) and FDA 21 CFR 177.1320.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "CAS Number": "9010-86-0",
+    "Certifications & Compliance": "TSCA EU Directive 2011/65/EU (RoHS) EU Directive 2002/96/EC (WEEE) FDA 21 CFR 177.1320(a)",
+    "Chemical Composition:": "Copolymer of ethylene and methyl acrylate",
+    "Food Contact Approval": "Yes"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792. ISO 1183",
+          "Value & unit": "0.93 g/cm3"
+        },
+        {
+          "Properties": "Ethyl Acrylate Comonomer Content",
+          "Test condition": "By Weight",
+          "Test method": "",
+          "Value & unit": "16 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C. 2.16 kg",
+          "Test method": "ASTM D1238. ISO 1133",
+          "Value & unit": "1 g/10 min"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "Differential Scanning Clorimetry (DSC)",
+          "Test method": "ASTM D3418. ISO 3146",
+          "Value & unit": "96 °C"
+        },
+        {
+          "Properties": "Processing Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "< 310 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525. ISO 306",
+          "Value & unit": "60 °C"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792. ISO 1183",
+          "Value & unit": "0.93 g/cm³"
+        },
+        {
+          "Properties": "Ethyl Acrylate Comonomer Content",
+          "Test condition": "By Weight",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C. 2.16 kg",
+          "Test method": "ASTM D1238. ISO 1133",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "Differential Scanning Clorimetry (DSC)",
+          "Test method": "ASTM D3418. ISO 3146",
+          "Value & unit": "96 °C"
+        },
+        {
+          "Properties": "Processing Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "< 310 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525. ISO 306",
+          "Value & unit": "60 °C"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792. ISO 1183",
+          "Value & unit": "7.761222 lb/gal"
+        },
+        {
+          "Properties": "Ethyl Acrylate Comonomer Content",
+          "Test condition": "By Weight",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "At 190°C. 2.16 kg",
+          "Test method": "ASTM D1238. ISO 1133",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "Differential Scanning Clorimetry (DSC)",
+          "Test method": "ASTM D3418. ISO 3146",
+          "Value & unit": "204.8 °F"
+        },
+        {
+          "Properties": "Processing Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "< 590 °F"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "",
+          "Test method": "ASTM D1525. ISO 306",
+          "Value & unit": "140 °F"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    }
+  ]
+}

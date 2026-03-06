@@ -1,0 +1,668 @@
+{
+  "Product Name": "SUMIKASUPER LCP E6808LHF",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Liquid Crystal Polymers (LCP)",
+  "Supplier": "Sumitomo Chemical",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Moldability, Good| | Thermal Stability, Good| | Shrinkage, Low| | Oil Resistant| | Heat Resistance, High| | Weldable, Ultrasonic| | Warpage, Low| | Strength, High| | Water Absorption, Low to None| | Viscosity, Low| | Heat Aging Resistance, Good| | Flow, High| | Bondability| | Filled, Glass Fiber| | Lead Content, Low to None| | Flame retarded| | Chemical resistance, Good",
+  "Chemical family": null,
+  "Conversion Mode": "Injection Molding",
+  "Description": "SUMIKASUPER LCP E6808LHF by Sumitomo Chemical is high fluidity, ultra-high heat resistant and ultra-low warpage thermotropic liquid crystalline polyester (LCP) grade reinforced with 40% glass fiber or inorganic filler. It exhibits high strength, increased light transmittance, high heat aging resistance, low viscosity, high moldability, low shrinkage and low coefficient of linear expansion (flow direction). It offers high-speed setting with less flash production, high anisotropy, low weld strength, rapid solidification speed, excellent flame retardancy, low water absorbency, highest limiting oxygen index and high thermal stability. It provides outstanding chemical resistance, hot water resistance, low amount of gas generation on heating, bondability with off-the-shelf adhesives and no surface treatment. It shows high temperature and high shear rate dependence on apparent melt viscosity. It does not expand or deteriorate when exposed to oils, even at high temperatures. It is welded with ultrasonic welding and applicable to lead-free soldering (SMD). SUMIKASUPER LCP E6808LHF is suitable for processing by high precision injection molding. Used in CPU sockets. Complies with UL 94 V-0 flame rating.",
+  "General Properties": {
+    "Appearance": "Liquid",
+    "Certifications & Compliance": "UL 94 V-0 rated"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "",
+          "Test method": "ASTM D495",
+          "Value & unit": "140 s"
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC method",
+          "Value & unit": "190 V"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 109Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "3.6"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 106Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "3.8"
+        },
+        {
+          "Properties": "Dielectric Tangent",
+          "Test condition": "At 109Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "0.004"
+        },
+        {
+          "Properties": "Dielectric Tangent",
+          "Test condition": "At 106Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "0.038"
+        },
+        {
+          "Properties": "Specific Volume Resistance",
+          "Test condition": "",
+          "Test method": "ASTM D257",
+          "Value & unit": "1013 ohm-m"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "",
+          "Test method": "ASTM D495",
+          "Value & unit": "140 s"
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC method",
+          "Value & unit": "190 V"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 109Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "3.6"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 106Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "3.8"
+        },
+        {
+          "Properties": "Dielectric Tangent",
+          "Test condition": "At 109Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dielectric Tangent",
+          "Test condition": "At 106Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Volume Resistance",
+          "Test condition": "",
+          "Test method": "ASTM D257",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "",
+          "Test method": "ASTM D495",
+          "Value & unit": "140 s"
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC method",
+          "Value & unit": "190 V"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 109Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "3.6"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 106Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": "3.8"
+        },
+        {
+          "Properties": "Dielectric Tangent",
+          "Test condition": "At 109Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dielectric Tangent",
+          "Test condition": "At 106Hz",
+          "Test method": "ASTM D150",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Volume Resistance",
+          "Test condition": "",
+          "Test method": "ASTM D257",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.3 thickness, NC, BK mmt",
+          "Test method": "",
+          "Value & unit": "V-0"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "JIS K7201",
+          "Value & unit": "44"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.3 thickness, NC, BK mmt",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "JIS K7201",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.3 thickness, NC, BK mmt",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "JIS K7201",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "4.5 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D790",
+          "Value & unit": "12.5 GPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D790",
+          "Value & unit": "140 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell R",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": "97"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 6.4t",
+          "Test method": "ASTM D256",
+          "Value & unit": "96 J/m"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179",
+          "Value & unit": "34 kJ/m2"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Izod",
+          "Test condition": "At 6.4t",
+          "Test method": "ASTM D256",
+          "Value & unit": "270 J/m"
+        },
+        {
+          "Properties": "Poisson's Ratio",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": "0.4"
+        },
+        {
+          "Properties": "Shear Strength",
+          "Test condition": "",
+          "Test method": "ASTM D732",
+          "Value & unit": "54 MPa"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "130 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "4.5 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D790",
+          "Value & unit": "12500 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D790",
+          "Value & unit": "140 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell R",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 6.4t",
+          "Test method": "ASTM D256",
+          "Value & unit": "96 J/m"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179",
+          "Value & unit": "34 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Izod",
+          "Test condition": "At 6.4t",
+          "Test method": "ASTM D256",
+          "Value & unit": "270 J/m"
+        },
+        {
+          "Properties": "Poisson's Ratio",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Shear Strength",
+          "Test condition": "",
+          "Test method": "ASTM D732",
+          "Value & unit": "54000000 Pa"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "130 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "4.5 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D790",
+          "Value & unit": "1812971.7216 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D790",
+          "Value & unit": "20305.2832822 psi"
+        },
+        {
+          "Properties": "Hardness, Rockwell R",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "At 6.4t",
+          "Test method": "ASTM D256",
+          "Value & unit": "1.7952 ft-lb/in"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179",
+          "Value & unit": "16.167 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Izod",
+          "Test condition": "At 6.4t",
+          "Test method": "ASTM D256",
+          "Value & unit": "5.049 ft-lb/in"
+        },
+        {
+          "Properties": "Poisson's Ratio",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Shear Strength",
+          "Test condition": "",
+          "Test method": "ASTM D732",
+          "Value & unit": "405033.48 Torr"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "18854.9059049 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "TD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": "0.4 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "MD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": "0.17 %"
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.7"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "",
+          "Test method": "ASTM D570",
+          "Value & unit": "0.02 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "TD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": "0.4 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "MD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": "0.17 %"
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.7"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "",
+          "Test method": "ASTM D570",
+          "Value & unit": "0.02 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "TD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": "0.4 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "MD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": "0.17 %"
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.7"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "",
+          "Test method": "ASTM D570",
+          "Value & unit": "0.02 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "At 150°C, MD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": "0.4 10-5/°C"
+        },
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "At 150°C, TD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": "8.1 10-5/°C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "270 °C"
+        },
+        {
+          "Properties": "Soldering Resistance",
+          "Test condition": "",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": "274 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "At 150°C, MD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "At 150°C, TD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "270 °C"
+        },
+        {
+          "Properties": "Soldering Resistance",
+          "Test condition": "",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "At 150°C, MD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "At 150°C, TD",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "518 °F"
+        },
+        {
+          "Properties": "Soldering Resistance",
+          "Test condition": "",
+          "Test method": "Sumitomo Chemical Method",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

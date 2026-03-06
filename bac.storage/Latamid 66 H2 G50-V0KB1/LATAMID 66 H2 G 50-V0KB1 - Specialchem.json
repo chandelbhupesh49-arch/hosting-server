@@ -1,0 +1,775 @@
+{
+  "Product Name": "LATAMID 66 H2 G/50-V0KB1",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyamide (PA) / Nylon",
+  "Supplier": "LATI",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Oil Resistant| | UV Resistance, Good| | Toughness, Good| | Grease Resistant| | Stiffness, Good| | Fatigue Resistant| | Heat stabilized| | Wear resistance, Good| | Shrinkage, High| | Paintable| | Electrical Properties, Good| | Filled, Glass Fiber| | Flame retarded| | Flow, Good| | Colorability, Good| | Glycol Resistant| | Chemical resistance, Good",
+  "Chemical family": "PA 66 (Nylon 66)",
+  "Conversion Mode": "Injection Molding",
+  "Description": "LATAMID 66 H2 G/50-V0KB1 by LATI is a heat stabilized, red phosphorous containing flame retardant polyamide 66 (PA66) based compound reinforced with 50% glass fibers. Can be stabilized to improve resistance to coolants (e.g. glycol), oil or grease and can be made UV resistant. Has excellent colorability, can be easily painted and is suitable for in-line painting at 150-160°C. Possesses good mechanical-, thermal-, electrical- properties and stiffness. Exhibits fatigue-, chemical, wear-resistance and a high moisture absorption that improves toughness. Shows improved aesthetic, flowability and shrinkage with mixing of different additives. Is suitable for processing by injection molding. Potential applications include automotive, precision mechanics, household appliances, electronics and biobased applications. LATAMID 66 H2 G/50-V0KB1 complies with UL94 V-0 flame rating.",
+  "General Properties": {
+    "Certifications & Compliance": "UL94 V-0 Flame Rating"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "Solution A (without surfactant)",
+          "Test method": "IEC 60112",
+          "Value & unit": "600 V"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "Solution A (without surfactant)",
+          "Test method": "IEC 60112",
+          "Value & unit": "600 V"
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "Solution A (without surfactant)",
+          "Test method": "IEC 60112",
+          "Value & unit": "600 V"
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "(0.118, 0.059) in thickness",
+          "Test method": "",
+          "Value & unit": "V-0"
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "0.029 in thickness",
+          "Test method": "",
+          "Value & unit": "HB"
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "1.0 mm, 2.0 mm",
+          "Test method": "IEC 60695",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "1mm, 2 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "800 °C"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ASTM D2863",
+          "Value & unit": "32 %"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "(0.118, 0.059) in thickness",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "0.029 in thickness",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "1.0 mm, 2.0 mm",
+          "Test method": "IEC 60695",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "1mm, 2 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "800 °C"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ASTM D2863",
+          "Value & unit": "32 %"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "(0.118, 0.059) in thickness",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "0.029 in thickness",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "1.0 mm, 2.0 mm",
+          "Test method": "IEC 60695",
+          "Value & unit": "1760 °F"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "1mm, 2 mm",
+          "Test method": "IEC 60695-2-13",
+          "Value & unit": "1472 °F"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ASTM D2863",
+          "Value & unit": "32 %"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "300°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.8 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "250°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.7 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "195°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.5 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "73°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "2.2 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "140°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.2 %"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "73°F",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "4.67 ft.lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "-4°F",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "4.21 ft.lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "73°F",
+          "Test method": "ISO 179-1eU",
+          "Value & unit": "30.37 ft.lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "-4°F",
+          "Test method": "ISO 179-1eU",
+          "Value & unit": "30.37 ft.lb/in²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 300°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "650 ksi"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 140°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "1230 ksi"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 73°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "1960 ksi"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 195°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "1040 ksi"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 250°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "870 ksi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "195°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "14500 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "250°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "11600 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "73°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "26100 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "140°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "18100 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "300°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "9400 psi"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "300°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.8 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "250°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.7 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "195°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.5 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "73°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "2.2 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "140°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.2 %"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "73°F",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "9.8140984 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "-4°F",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "8.8473992 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "73°F",
+          "Test method": "ISO 179-1eU",
+          "Value & unit": "63.8231624 kJ/m²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "-4°F",
+          "Test method": "ISO 179-1eU",
+          "Value & unit": "63.8231624 kJ/m²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 300°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "4481.1 MPa"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 140°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "8479.62 MPa"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 73°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "13512.24 MPa"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 195°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "7169.76 MPa"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 250°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "5997.78 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "195°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "99.97398085 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "250°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "79.97918468 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "73°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "179.95316553 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "140°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "124.79510713 MPa"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "300°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "64.81071862 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "300°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.8 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "250°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.7 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "195°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.5 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "73°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "2.2 %"
+        },
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "140°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "3.2 %"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "73°F",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "4.67 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "-4°F",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "4.21 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "73°F",
+          "Test method": "ISO 179-1eU",
+          "Value & unit": "30.37 ft-lb/in²"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Charpy",
+          "Test condition": "-4°F",
+          "Test method": "ISO 179-1eU",
+          "Value & unit": "30.37 ft-lb/in²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 300°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "650000 psi"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 140°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "1230000 psi"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 73°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "1960000 psi"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 195°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "1040000 psi"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "Tensile (speed 0.04 in/min), at 250°F",
+          "Test method": "ISO 527-1",
+          "Value & unit": "870000 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "195°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "14500 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "250°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "11600 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "73°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "26100 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "140°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "18100 psi"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "300°F, 0.196 in/min",
+          "Test method": "ISO 527-1",
+          "Value & unit": "9400 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.56 g/cm3"
+        },
+        {
+          "Properties": "Dimensional Stabillity",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "40"
+        },
+        {
+          "Properties": "Moisture Absorption",
+          "Test condition": "after 24 Hours",
+          "Test method": "ISO 62-4",
+          "Value & unit": "0.25 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.56 g/cm³"
+        },
+        {
+          "Properties": "Dimensional Stabillity",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Moisture Absorption",
+          "Test condition": "after 24 Hours",
+          "Test method": "ISO 62-4",
+          "Value & unit": "0.25 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "13.018824 lb/gal"
+        },
+        {
+          "Properties": "Dimensional Stabillity",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Moisture Absorption",
+          "Test condition": "after 24 Hours",
+          "Test method": "ISO 62-4",
+          "Value & unit": "0.25 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "Longitudinal, (+86°C to +212°F)",
+          "Test method": "ISO 11359",
+          "Value & unit": "2 µin/(in·°F)"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 66 psi (0.46 Mpa)",
+          "Test method": "ISO 75",
+          "Value & unit": "500 °F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 264 psi (1.80 Mpa)",
+          "Test method": "ISO 75",
+          "Value & unit": "482 °F"
+        },
+        {
+          "Properties": "Maximum Service Temperature, Air",
+          "Test condition": "Long period (20,000h)",
+          "Test method": "",
+          "Value & unit": "266 °F"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "11 lb (heating rate 122°F/h)",
+          "Test method": "ISO 306",
+          "Value & unit": "491 °F"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "Longitudinal, (+86°C to +212°F)",
+          "Test method": "ISO 11359",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 66 psi (0.46 Mpa)",
+          "Test method": "ISO 75",
+          "Value & unit": "260 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 264 psi (1.80 Mpa)",
+          "Test method": "ISO 75",
+          "Value & unit": "250 °C"
+        },
+        {
+          "Properties": "Maximum Service Temperature, Air",
+          "Test condition": "Long period (20,000h)",
+          "Test method": "",
+          "Value & unit": "130 °C"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "11 lb (heating rate 122°F/h)",
+          "Test method": "ISO 306",
+          "Value & unit": "255 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear",
+          "Test condition": "Longitudinal, (+86°C to +212°F)",
+          "Test method": "ISO 11359",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 66 psi (0.46 Mpa)",
+          "Test method": "ISO 75",
+          "Value & unit": "500 °F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT)",
+          "Test condition": "at 264 psi (1.80 Mpa)",
+          "Test method": "ISO 75",
+          "Value & unit": "482 °F"
+        },
+        {
+          "Properties": "Maximum Service Temperature, Air",
+          "Test condition": "Long period (20,000h)",
+          "Test method": "",
+          "Value & unit": "266 °F"
+        },
+        {
+          "Properties": "Vicat Softening Temperature",
+          "Test condition": "11 lb (heating rate 122°F/h)",
+          "Test method": "ISO 306",
+          "Value & unit": "491 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

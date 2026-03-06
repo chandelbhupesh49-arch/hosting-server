@@ -1,0 +1,752 @@
+{
+  "Product Name": "ZENITE® ZE55201",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Liquid Crystal Polymers (LCP)",
+  "Supplier": "Celanese",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Strength, High Temperature| | Filled, Mineral| | Oxidation Resistant| | Impact Resistance, Excellent| | Tensile Strength, High| | Halogen Free| | Crystalinity, High| | Filled, Glass Fiber| | Chemical resistance, Good",
+  "Chemical family": null,
+  "Conversion Mode": "Injection Molding",
+  "Description": "ZENITE® ZE55201 by Celanese is a halogen-free, high performance, highly crystalline LCP (liquid crystal polymer) grade reinforced with 50% mineral/ glass fiber. Exhibits very close tolerance (up to tolerance class T6), very low heat of fusion (short cycle times possible), very high tensile strength & tensile modulus, very low coefficient of thermal expansion (comparable with that of steel & ceramics), excellent impact resistance and excellent heat deflection temperature. It can be processed using flash-free injection molding. ZENITE® ZE55201 is suitable for stable (precise) dimensions, high-temperature performance in eco-friendly thin-walled applications. Specifically suitable for applications requiring ultra-flatness. Possible applications include aerospace, defense, automotive, transportation, buildings, construction, consumer goods, electricals, electronics, energy, fluid handling and industrial markets.",
+  "General Properties": {
+    "Appearance": "Liquid",
+    "Certifications & Compliance": "UL 94"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC 60112",
+          "Value & unit": "175"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "",
+          "Test method": "IEC 60243-1",
+          "Value & unit": "37 kV/mm"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "310 E-4"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 100 Hz",
+          "Test method": "IEC 60250",
+          "Value & unit": "310 E-4"
+        },
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "4"
+        },
+        {
+          "Properties": "Surface Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": "> 1E15 ohm"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": "> 1E13 ohm.m"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC 60112",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "",
+          "Test method": "IEC 60243-1",
+          "Value & unit": "37 kV/mm"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 100 Hz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Surface Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": "> 1000000000000000 ohm"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC 60112",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "",
+          "Test method": "IEC 60243-1",
+          "Value & unit": "939.8 V/mil"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 100 Hz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Relative Permittivity",
+          "Test condition": "1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Surface Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": "> 1000000000000000 ohm"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.8 mm",
+          "Test method": "UL 94",
+          "Value & unit": "V-0 Class"
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 1.6 mm",
+          "Test method": "UL 94",
+          "Value & unit": "V-0 Class"
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 1.5 mm",
+          "Test method": "UL 94",
+          "Value & unit": "V-0"
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ISO 4589",
+          "Value & unit": "41 %"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.8 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 1.6 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 1.5 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ISO 4589",
+          "Value & unit": "41 %"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.8 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 1.6 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 1.5 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Limiting Oxygen Index (LOI)",
+          "Test condition": "",
+          "Test method": "ISO 4589",
+          "Value & unit": "41 %"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Compressive Strength",
+          "Test condition": "At 1% strain",
+          "Test method": "ISO 604",
+          "Value & unit": "21.3 MPa"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "12500 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "165 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "3.6 kJ/m2"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C, 1mm/min",
+          "Test method": "ISO 527-2",
+          "Value & unit": "15800 MPa"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break, 23°C, 5mm/min",
+          "Test method": "ISO 527-2",
+          "Value & unit": "1.4 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "At 23°C, 5mm/min",
+          "Test method": "ISO 527-2",
+          "Value & unit": "88 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Compressive Strength",
+          "Test condition": "At 1% strain",
+          "Test method": "ISO 604",
+          "Value & unit": "21.3 MPa"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "12500 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "165 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "3.6 kJ/m²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C, 1mm/min",
+          "Test method": "ISO 527-2",
+          "Value & unit": "15800 MPa"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break, 23°C, 5mm/min",
+          "Test method": "ISO 527-2",
+          "Value & unit": "1.4 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "At 23°C, 5mm/min",
+          "Test method": "ISO 527-2",
+          "Value & unit": "88 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Compressive Strength",
+          "Test condition": "At 1% strain",
+          "Test method": "ISO 604",
+          "Value & unit": "3089.303813649 psi"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "1812971.7216 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "23931.22672545 psi"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "1.7118 ft-lb/in²"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C, 1mm/min",
+          "Test method": "ISO 527-2",
+          "Value & unit": "2291596.2561 psi"
+        },
+        {
+          "Properties": "Tensile Strain",
+          "Test condition": "At Break, 23°C, 5mm/min",
+          "Test method": "ISO 527-2",
+          "Value & unit": "1.4 %"
+        },
+        {
+          "Properties": "Tensile Strength at Break",
+          "Test condition": "At 23°C, 5mm/min",
+          "Test method": "ISO 527-2",
+          "Value & unit": "12763.32092024 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density, Melt",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": "1620 kg/m3"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density, Melt",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": "1.62 g/cm³"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density, Melt",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": "13.519548 lb/gal"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1850 kg/m3"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.85 g/cm³"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "15.43899 lb/gal"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Ejection temperature",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": "270 °C"
+        }
+      ],
+      "section": "Rheological properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Ejection temperature",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Rheological properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Ejection temperature",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Rheological properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear, Normal to Flow",
+          "Test condition": "",
+          "Test method": "ISO 11359-2",
+          "Value & unit": "0.27 E-4/°C"
+        },
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "",
+          "Test method": "ISO 11359-2",
+          "Value & unit": "0.15 E-4/°C"
+        },
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75-1,-2",
+          "Value & unit": "300 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75-1,-2",
+          "Value & unit": "290 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "At 10°C/min",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "335 °C"
+        },
+        {
+          "Properties": "Specific Heat Capacity",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": "1500 J/(kg K)"
+        },
+        {
+          "Properties": "Thermal Conductivity",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": "0.4 W/(m K)"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear, Normal to Flow",
+          "Test condition": "",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75-1,-2",
+          "Value & unit": "300 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75-1,-2",
+          "Value & unit": "290 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "At 10°C/min",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "335 °C"
+        },
+        {
+          "Properties": "Specific Heat Capacity",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Thermal Conductivity",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "CTE, Linear, Normal to Flow",
+          "Test condition": "",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "CTE, Linear, Parallel to Flow",
+          "Test condition": "",
+          "Test method": "ISO 11359-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75-1,-2",
+          "Value & unit": "572 °F"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ISO 75-1,-2",
+          "Value & unit": "554 °F"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "At 10°C/min",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "635 °F"
+        },
+        {
+          "Properties": "Specific Heat Capacity",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Thermal Conductivity",
+          "Test condition": "",
+          "Test method": "Internal",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

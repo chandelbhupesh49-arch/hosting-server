@@ -1,0 +1,486 @@
+{
+  "Product Name": "Petrothene NA271009",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyethylene (PE)",
+  "Supplier": "LyondellBasell",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Food contact approved| | Stiffness, High",
+  "Chemical family": "Medium-Density Polyethylene (MDPE)",
+  "Conversion Mode": "Blown Film Extrusion|",
+  "Description": "Petrothene NA271009 by LyondellBasell is a medium density polyethylene (MDPE) grade. Exhibits good film optics and high stiffness. Is suitable for processing by cast film extrusion and blown film extrusion. Available as translucent to white colored pellets with slight odor. Petrothene NA271009 by LyondellBasell is recommended for overwrap film, bags & pouches, food packaging film, lamination film and secondary packaging applications. Complies with AICS, DSL, IECSC, ENCS, KECI, NZIoC, PICCS, TSCA, TCSCA, REACH (EU) No. 1907/2006 and FDA 21 CFR 177.1520 regulations.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "AICS, DSL, IECSC, ENCS, KECI, NZIoC, PICCS, TSCA, TCSCA, REACH (EU) No. 1907/2006, FDA 21 CFR 177.1520",
+    "Food Contact Approval": "Yes"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Auto-ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "> 300 °C"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Auto-ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "> 300 °C"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Auto-ignition Temperature",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "> 572 °F"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "1% Secant Modulus, MD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "46000 psi"
+        },
+        {
+          "Properties": "1% Secant Modulus, TD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "54000 psi"
+        },
+        {
+          "Properties": "Film Tensile Strength at Break, MD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "3900 psi"
+        },
+        {
+          "Properties": "Film Tensile Strength at Break, TD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "3300 psi"
+        },
+        {
+          "Properties": "Impact Strength, Dart Drop",
+          "Test condition": "F50",
+          "Test method": "ASTM D1709",
+          "Value & unit": "70 g"
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "MD",
+          "Test method": "ASTM D1922",
+          "Value & unit": "185 g"
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "TD",
+          "Test method": "ASTM D1922",
+          "Value & unit": "255 g"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "1% Secant Modulus, MD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "317.1588358 MPa"
+        },
+        {
+          "Properties": "1% Secant Modulus, TD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "372.3168942 MPa"
+        },
+        {
+          "Properties": "Film Tensile Strength at Break, MD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "26.88955347 MPa"
+        },
+        {
+          "Properties": "Film Tensile Strength at Break, TD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "22.75269909 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Dart Drop",
+          "Test condition": "F50",
+          "Test method": "ASTM D1709",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "MD",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "TD",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "1% Secant Modulus, MD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "46000 psi"
+        },
+        {
+          "Properties": "1% Secant Modulus, TD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "54000 psi"
+        },
+        {
+          "Properties": "Film Tensile Strength at Break, MD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "3900 psi"
+        },
+        {
+          "Properties": "Film Tensile Strength at Break, TD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "3300 psi"
+        },
+        {
+          "Properties": "Impact Strength, Dart Drop",
+          "Test condition": "F50",
+          "Test method": "ASTM D1709",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "MD",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Tear Strength",
+          "Test condition": "TD",
+          "Test method": "ASTM D1922",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Gloss",
+          "Test condition": "At 45°",
+          "Test method": "ASTM D2457",
+          "Value & unit": "62 %"
+        },
+        {
+          "Properties": "Haze",
+          "Test condition": "",
+          "Test method": "ASTM D1003",
+          "Value & unit": "7.5 %"
+        }
+      ],
+      "section": "Optical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Gloss",
+          "Test condition": "At 45°",
+          "Test method": "ASTM D2457",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Haze",
+          "Test condition": "",
+          "Test method": "ASTM D1003",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Optical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Gloss",
+          "Test condition": "At 45°",
+          "Test method": "ASTM D2457",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Haze",
+          "Test condition": "",
+          "Test method": "ASTM D1003",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Optical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "350 %"
+        },
+        {
+          "Properties": "Elongation at Break, TD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "620 %"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "350 %"
+        },
+        {
+          "Properties": "Elongation at Break, TD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "620 %"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break, MD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "350 %"
+        },
+        {
+          "Properties": "Elongation at Break, TD",
+          "Test condition": "",
+          "Test method": "ASTM D882",
+          "Value & unit": "620 %"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D1505",
+          "Value & unit": "0.93 g/cm³"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C, 2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": "1.2 g/10 min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D1505",
+          "Value & unit": "0.93 g/cm³"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C, 2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D1505",
+          "Value & unit": "7.761222 lb/gal"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "190°C, 2.16 kg",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "50 - 170 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "50 - 170 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "122 - 338 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

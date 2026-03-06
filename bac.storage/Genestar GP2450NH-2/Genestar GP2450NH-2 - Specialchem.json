@@ -1,0 +1,703 @@
+{
+  "Product Name": "GENESTAR™ GP2450NH-2",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polyamide (PA) / Nylon",
+  "Supplier": "Kuraray",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Mechanical Properties, Good| | Flame retarded, Halogen free| | Filled, Glass Fiber",
+  "Chemical family": "Polyphthalamide (PPA)",
+  "Conversion Mode": "Injection Molding",
+  "Description": "GENESTAR™ GP2450NH-2 by Kuraray is a standard, halogen-free polyamide (PA-9T) grade reinforced with 45% glass-fiber. It exhibits balance between mechanical properties and fluidity as existing halogen-based flame retardant brands. It is used in the manufacturing of board-to-cable connector, board-to-cable (FPC) connector and USB connector. GENESTAR™ GP2450NH-2 do not contain chlorine or bromine with V-0 flame retardant rating.",
+  "General Properties": {
+    "Color": "Black"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "At 23°C",
+          "Test method": "IEC 60112",
+          "Value & unit": "> 600 V"
+        },
+        {
+          "Properties": "Dielectric Loss Tangent",
+          "Test condition": "At 23°C, 1 MHz",
+          "Test method": "JIS C2138",
+          "Value & unit": "0.0134"
+        },
+        {
+          "Properties": "Dielectric Loss Tangent",
+          "Test condition": "At 23°C, 10 GHz",
+          "Test method": "ASTM D2520",
+          "Value & unit": "0.0088"
+        },
+        {
+          "Properties": "Dielectric Loss Tangent",
+          "Test condition": "At 23°C, 1 GHz",
+          "Test method": "ASTM D2520",
+          "Value & unit": "0.0086"
+        },
+        {
+          "Properties": "High Amp Arc Ignition (HAI)",
+          "Test condition": "At 0.4 & 1.5 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": "15 - 29"
+        },
+        {
+          "Properties": "High Amp Arc Ignition (HAI)",
+          "Test condition": "At 3.0 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": "> 120"
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 0.4 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": "15 - 29 s"
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 1.5 & 3.00 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": "> 120 s"
+        },
+        {
+          "Properties": "Inclined-Plane Tracking",
+          "Test condition": "",
+          "Test method": "UL 746A",
+          "Value & unit": "1.5 kV"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "At 23°C",
+          "Test method": "IEC 60112",
+          "Value & unit": "> 600 V"
+        },
+        {
+          "Properties": "Dielectric Loss Tangent",
+          "Test condition": "At 23°C, 1 MHz",
+          "Test method": "JIS C2138",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dielectric Loss Tangent",
+          "Test condition": "At 23°C, 10 GHz",
+          "Test method": "ASTM D2520",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dielectric Loss Tangent",
+          "Test condition": "At 23°C, 1 GHz",
+          "Test method": "ASTM D2520",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High Amp Arc Ignition (HAI)",
+          "Test condition": "At 0.4 & 1.5 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High Amp Arc Ignition (HAI)",
+          "Test condition": "At 3.0 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 0.4 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 1.5 & 3.00 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Inclined-Plane Tracking",
+          "Test condition": "",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "At 23°C",
+          "Test method": "IEC 60112",
+          "Value & unit": "> 600 V"
+        },
+        {
+          "Properties": "Dielectric Loss Tangent",
+          "Test condition": "At 23°C, 1 MHz",
+          "Test method": "JIS C2138",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dielectric Loss Tangent",
+          "Test condition": "At 23°C, 10 GHz",
+          "Test method": "ASTM D2520",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Dielectric Loss Tangent",
+          "Test condition": "At 23°C, 1 GHz",
+          "Test method": "ASTM D2520",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High Amp Arc Ignition (HAI)",
+          "Test condition": "At 0.4 & 1.5 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "High Amp Arc Ignition (HAI)",
+          "Test condition": "At 3.0 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 0.4 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Hot Wire Ignition (HWI)",
+          "Test condition": "At 1.5 & 3.00 mm, 23°C",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Inclined-Plane Tracking",
+          "Test condition": "",
+          "Test method": "UL 746A",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.15, 0.4 & 0.44 mm, 23°C",
+          "Test method": "",
+          "Value & unit": "V-0"
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 0.4 & 3.0 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 0.75 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "930 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 0.4 & 0.75 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "750 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 3.0 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "825 °C"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.15, 0.4 & 0.44 mm, 23°C",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 0.4 & 3.0 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "960 °C"
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 0.75 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "930 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 0.4 & 0.75 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "750 °C"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 3.0 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "825 °C"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.15, 0.4 & 0.44 mm, 23°C",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 0.4 & 3.0 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "1760 °F"
+        },
+        {
+          "Properties": "Glow Wire Flammability Index (GWFI)",
+          "Test condition": "At 0.75 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "1706 °F"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 0.4 & 0.75 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "1382 °F"
+        },
+        {
+          "Properties": "Glow Wire Ignition Temperature (GWIT)",
+          "Test condition": "At 3.0 mm",
+          "Test method": "IEC60695-2 10-13",
+          "Value & unit": "1517 °F"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527",
+          "Value & unit": "1.5 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "13.9 GPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "220 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "9.3 kJ/m"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527",
+          "Value & unit": "13.7 GPa"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527",
+          "Value & unit": "150 MPa"
+        },
+        {
+          "Properties": "Weld Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "30 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527",
+          "Value & unit": "1.5 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "13900 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "220 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527",
+          "Value & unit": "13700 MPa"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527",
+          "Value & unit": "150 MPa"
+        },
+        {
+          "Properties": "Weld Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527",
+          "Value & unit": "1.5 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "2016024.5544 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": "31908.3023006 psi"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527",
+          "Value & unit": "1987017.0069 psi"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 527",
+          "Value & unit": "21755.6606595 psi"
+        },
+        {
+          "Properties": "Weld Strength",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 178",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Bar-flow Length",
+          "Test condition": "At 320°C, 0.5 mm, 750kgf",
+          "Test method": "",
+          "Value & unit": "55 mm"
+        },
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.53 g/cm3"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.2 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.7 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 24 hr in Water, 23°C",
+          "Test method": "ISO 62",
+          "Value & unit": "0.1 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Bar-flow Length",
+          "Test condition": "At 320°C, 0.5 mm, 750kgf",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.53 g/cm³"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.2 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.7 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 24 hr in Water, 23°C",
+          "Test method": "ISO 62",
+          "Value & unit": "0.1 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Bar-flow Length",
+          "Test condition": "At 320°C, 0.5 mm, 750kgf",
+          "Test method": "",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "12.768462 lb/gal"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.2 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 294-4",
+          "Value & unit": "0.7 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 24 hr in Water, 23°C",
+          "Test method": "ISO 62",
+          "Value & unit": "0.1 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 75-Af",
+          "Value & unit": "280 °C"
+        },
+        {
+          "Properties": "Glass Transition Temperature (Tg)",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 11357-2",
+          "Value & unit": "125 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "306 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 75-Af",
+          "Value & unit": "280 °C"
+        },
+        {
+          "Properties": "Glass Transition Temperature (Tg)",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 11357-2",
+          "Value & unit": "125 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "306 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 75-Af",
+          "Value & unit": "536 °F"
+        },
+        {
+          "Properties": "Glass Transition Temperature (Tg)",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 11357-2",
+          "Value & unit": "257 °F"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "At 23°C",
+          "Test method": "ISO 11357-3",
+          "Value & unit": "582.8 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

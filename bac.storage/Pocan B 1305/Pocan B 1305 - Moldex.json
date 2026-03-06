@@ -1,0 +1,52 @@
+{
+  "Pocan B 1305": {
+    "general": {
+      "Trade name": "PBT",
+      "Category": "Pocan B 1305",
+      "Generic type": "PBT",
+      "Supplier": "Envalior (Lanxess)",
+      "Melt Temp.": "250 °C",
+      "Transition Temp.": "207 °C",
+      "Freeze Temp.": "207 °C",
+      "Ejection Temp.": "187 °C",
+      "Mold Temp.": "80 °C",
+      "Coolant temp.": "80 °C"
+    },
+    "processingCurves": [],
+    "processConditions": [],
+    "mechanicalProperties": [
+      {
+        "name": "Flame-retardant chemistry code",
+        "value": "-",
+        "unit": "[-]"
+      }
+    ],
+    "designRules": [
+      {
+        "name": "Min. wall thickness",
+        "value": "0.8",
+        "unit": "[mm]"
+      },
+      {
+        "name": "Max. wall thickness",
+        "value": "3.0",
+        "unit": "[mm]"
+      },
+      {
+        "name": "Min. target draft angle",
+        "value": "0.1",
+        "unit": "[deg]"
+      },
+      {
+        "name": "Upper test draft angle",
+        "value": "3.0",
+        "unit": "[deg]"
+      },
+      {
+        "name": "L/t ratio",
+        "value": "190",
+        "unit": "[-]"
+      }
+    ]
+  }
+}

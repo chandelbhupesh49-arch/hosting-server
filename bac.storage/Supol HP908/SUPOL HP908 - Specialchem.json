@@ -1,0 +1,398 @@
+{
+  "Product Name": "SUPOL® HP908",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polypropylene (PP)",
+  "Supplier": "HDC HYUNDAI EP",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Heat Resistance, Good| | Strength, High| | Weight, Low",
+  "Chemical family": null,
+  "Conversion Mode": "-",
+  "Description": "SUPOL® HP908 is a lightweight, mobile polypropylene (PP) grade by Hyundai EP. Exhibits antibacterial activity, thermal resistance and high strength. Provides excellent alteration, outstanding workability and measurable reliability. SUPOL® HP908 is used in automobile interior parts like seat covers and W/guards. Complies with RoHS.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "RoHS"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flash Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flash Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "260 °C"
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flash Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "500 °F"
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "124 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "1130 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "31.2 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell R",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": "92.5"
+        },
+        {
+          "Properties": "Impact Strength, Izod",
+          "Test condition": "At -10°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "25.2 J/m"
+        },
+        {
+          "Properties": "Impact Strength, Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "51.7 J/m"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "124 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "1130 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "31.2 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell R",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Izod",
+          "Test condition": "At -10°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "25.2 J/m"
+        },
+        {
+          "Properties": "Impact Strength, Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "51.7 J/m"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Elongation at Break",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "124 %"
+        },
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "163892.6436349 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "4525.177417176 psi"
+        },
+        {
+          "Properties": "Hardness, Rockwell R",
+          "Test condition": "",
+          "Test method": "ASTM D785",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Izod",
+          "Test condition": "At -10°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "0.47124 ft-lb/in"
+        },
+        {
+          "Properties": "Impact Strength, Izod",
+          "Test condition": "At 23°C",
+          "Test method": "ASTM D256",
+          "Value & unit": "0.96679 ft-lb/in"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "26 MPa"
+        }
+      ],
+      "section": "Other properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "26 MPa"
+        }
+      ],
+      "section": "Other properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Tensile Strength at Yield",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "3770.98118098 psi"
+        }
+      ],
+      "section": "Other properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.9 g/cm3"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "at 230°C, 2160g",
+          "Test method": "ASTM D1238",
+          "Value & unit": "9.4 g/10 min"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "0.9 g/cm³"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "at 230°C, 2160g",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "7.51086 lb/gal"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "at 230°C, 2160g",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Annealed",
+          "Test condition": "4.6 kg",
+          "Test method": "ASTM D648",
+          "Value & unit": "104.6 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "165 - 170 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Annealed",
+          "Test condition": "4.6 kg",
+          "Test method": "ASTM D648",
+          "Value & unit": "104.6 °C"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "165 - 170 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Annealed",
+          "Test condition": "4.6 kg",
+          "Test method": "ASTM D648",
+          "Value & unit": "220.28 °F"
+        },
+        {
+          "Properties": "Melting Point",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "329 - 338 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

@@ -1,0 +1,596 @@
+{
+  "Product Name": "LAPEROS® E130i",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Liquid Crystal Polymers (LCP)",
+  "Supplier": "Polyplastics (Daicel)",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Flow, High| | Vibration Damping| | Strength, Good| | Heat Resistance, High| | Filled, Glass Fiber| | Crystalline| | Elasticity, High",
+  "Chemical family": null,
+  "Conversion Mode": "Injection Molding",
+  "Description": "LAPEROS® E130i is a high flow liquid crystal polymer (LCP) grade reinforced with 30 % glass fiber. Possesses good mechanical strength, high vibration absorbing properties and elastic modulus. Exhibits good plasticity & crystallinity, heat resistance and low melting point. Can be processed by injection molding. Used in AV & OA equipment components, CD pickups in IT & audio equipment and SMT components. Complies with UL rating and RoHS.",
+  "General Properties": {
+    "Appearance": "Pellets",
+    "Certifications & Compliance": "UL E106764, RoHS"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "130 s"
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC 60112",
+          "Value & unit": "125 V"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "4.3"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "3.8"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 3 mm",
+          "Test method": "IEC 60243-1",
+          "Value & unit": "24 kV/mm"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 1 mm",
+          "Test method": "IEC 60243-1",
+          "Value & unit": "45 kV/mm"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.02"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.03"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": "9 × 1015 ohm-cm"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "130 s"
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC 60112",
+          "Value & unit": "125 V"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "4.3"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "3.8"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 3 mm",
+          "Test method": "IEC 60243-1",
+          "Value & unit": "24 kV/mm"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 1 mm",
+          "Test method": "IEC 60243-1",
+          "Value & unit": "45 kV/mm"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.02"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.03"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Arc Resistance",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "130 s"
+        },
+        {
+          "Properties": "Comparative Tracking Index (CTI)",
+          "Test condition": "",
+          "Test method": "IEC 60112",
+          "Value & unit": "125 V"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "4.3"
+        },
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "3.8"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 3 mm",
+          "Test method": "IEC 60243-1",
+          "Value & unit": "609.6 V/mil"
+        },
+        {
+          "Properties": "Dielectric Strength",
+          "Test condition": "At 1 mm",
+          "Test method": "IEC 60243-1",
+          "Value & unit": "1143 V/mil"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 kHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.02"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "At 1 MHz",
+          "Test method": "IEC 60250",
+          "Value & unit": "0.03"
+        },
+        {
+          "Properties": "Volume Resistivity",
+          "Test condition": "",
+          "Test method": "IEC 60093",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": "V-0"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "",
+          "Test method": "",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "15,000 MPa"
+        },
+        {
+          "Properties": "Flexural Strain",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "2.3 %"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "220 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell M",
+          "Test condition": "",
+          "Test method": "ISO 2039-2",
+          "Value & unit": "80"
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "35 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "2 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "175 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flexural Strain",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "220 MPa"
+        },
+        {
+          "Properties": "Hardness, Rockwell M",
+          "Test condition": "",
+          "Test method": "ISO 2039-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "35 kJ/m²"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "2 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "175 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flexural Strain",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ISO 178",
+          "Value & unit": "31908.3023006 psi"
+        },
+        {
+          "Properties": "Hardness, Rockwell M",
+          "Test condition": "",
+          "Test method": "ISO 2039-2",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Impact Strength, Notched Charpy",
+          "Test condition": "",
+          "Test method": "ISO 179/1eA",
+          "Value & unit": "16.6425 ft-lb/in²"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "2 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "25381.60410275 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.61 g/cm³"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 80×80×1mm, Injection pressure 60 MPa",
+          "Test method": "",
+          "Value & unit": "0.02 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 80×80×1mm, Injection pressure 60 MPa",
+          "Test method": "",
+          "Value & unit": "0.54 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.03 %"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "1.61 g/cm³"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 80×80×1mm, Injection pressure 60 MPa",
+          "Test method": "",
+          "Value & unit": "0.02 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 80×80×1mm, Injection pressure 60 MPa",
+          "Test method": "",
+          "Value & unit": "0.54 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.03 %"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Density",
+          "Test condition": "",
+          "Test method": "ISO 1183",
+          "Value & unit": "13.436094 lb/gal"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Flow",
+          "Test condition": "At 80×80×1mm, Injection pressure 60 MPa",
+          "Test method": "",
+          "Value & unit": "0.02 %"
+        },
+        {
+          "Properties": "Linear Mold Shrinkage, Transverse",
+          "Test condition": "At 80×80×1mm, Injection pressure 60 MPa",
+          "Test method": "",
+          "Value & unit": "0.54 %"
+        },
+        {
+          "Properties": "Water Absorption",
+          "Test condition": "At 23°C, 24 hr",
+          "Test method": "ISO 62",
+          "Value & unit": "0.03 %"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 264 Psi (1.80 MPa)",
+          "Test method": "ASTM D648",
+          "Value & unit": "280 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 66 Psi (0.45 MPa)",
+          "Test method": "ASTM D648",
+          "Value & unit": "290 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 264 Psi (1.80 MPa)",
+          "Test method": "ASTM D648",
+          "Value & unit": "280 °C"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 66 Psi (0.45 MPa)",
+          "Test method": "ASTM D648",
+          "Value & unit": "290 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 264 Psi (1.80 MPa)",
+          "Test method": "ASTM D648",
+          "Value & unit": "536 °F"
+        },
+        {
+          "Properties": "Heat Deflection Temperature (HDT), Unannealed",
+          "Test condition": "At 66 Psi (0.45 MPa)",
+          "Test method": "ASTM D648",
+          "Value & unit": "554 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "Product Name": "RTP 199 X 138253 A",
+  "Product Type": "Thermoplastics",
+  "Product Family": "Polypropylene (PP)",
+  "Supplier": "RTP Company",
+  "Availability": " Product Status:COMMERCIAL COMMERCIAL",
+  "Benefits": " | Smoke Emission, Low| | Cost Effective| | Ignition Resistant| | Flame retarded",
+  "Chemical family": null,
+  "Conversion Mode": "Injection Molding",
+  "Description": "RTP 199 X 138253 A by RTP Company is a flame retardant, high impact polypropylene (PP) grade. It provides cost-effectiveness, increased plastics ignition resistance & reduced flame spread speed, heat release and smoke generation. It can be processed using injection molding. RTP 199 X 138253 A can be used in industrial fan shrouds, components in electrical and consumer goods and power tool brackets or housings of water pump.",
+  "General Properties": {
+    "Color": "Natural"
+  },
+  "Other Properties": [
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "1 MHz, Dry",
+          "Test method": "ASTM D150",
+          "Value & unit": "2.2"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "1 MHz, Dry",
+          "Test method": "ASTM D150",
+          "Value & unit": "0.0032"
+        }
+      ],
+      "section": "Electrical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "1 MHz, Dry",
+          "Test method": "ASTM D150",
+          "Value & unit": "2.2"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "1 MHz, Dry",
+          "Test method": "ASTM D150",
+          "Value & unit": "0.0032"
+        }
+      ],
+      "section": "Electrical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Dielectric Constant",
+          "Test condition": "1 MHz, Dry",
+          "Test method": "ASTM D150",
+          "Value & unit": "2.2"
+        },
+        {
+          "Properties": "Dissipation Factor",
+          "Test condition": "1 MHz, Dry",
+          "Test method": "ASTM D150",
+          "Value & unit": "0.0032"
+        }
+      ],
+      "section": "Electrical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 3.0 mm",
+          "Test method": "UL 94",
+          "Value & unit": "V-0"
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.8 mm",
+          "Test method": "UL 94",
+          "Value & unit": "V-0"
+        }
+      ],
+      "section": "Flammability properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 3.0 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.8 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 3.0 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Flame Rating, UL 94",
+          "Test condition": "At 0.8 mm",
+          "Test method": "UL 94",
+          "Value & unit": ""
+        }
+      ],
+      "section": "Flammability properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "1172 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "33 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "1/8 in (3.2 mm) section",
+          "Test method": "ASTM D256",
+          "Value & unit": "534 J/m"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Izod",
+          "Test condition": "1/8 in (3.2 mm) section",
+          "Test method": "ASTM D4812",
+          "Value & unit": "No Break J/m"
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "896 MPa"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "> 10 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "24 MPa"
+        }
+      ],
+      "section": "Mechanical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "1172 MPa"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "33 MPa"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "1/8 in (3.2 mm) section",
+          "Test method": "ASTM D256",
+          "Value & unit": "534 J/m"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Izod",
+          "Test condition": "1/8 in (3.2 mm) section",
+          "Test method": "ASTM D4812",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "896 MPa"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "> 10 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "24 MPa"
+        }
+      ],
+      "section": "Mechanical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Flexural Modulus",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "169984.22861956 psi"
+        },
+        {
+          "Properties": "Flexural Strength",
+          "Test condition": "",
+          "Test method": "ASTM D790",
+          "Value & unit": "4786.24534509 psi"
+        },
+        {
+          "Properties": "Impact Strength, Notched Izod",
+          "Test condition": "1/8 in (3.2 mm) section",
+          "Test method": "ASTM D256",
+          "Value & unit": "9.9858 ft-lb/in"
+        },
+        {
+          "Properties": "Impact Strength, Unnotched Izod",
+          "Test condition": "1/8 in (3.2 mm) section",
+          "Test method": "ASTM D4812",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Modulus of Elasticity",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "129953.81300608 psi"
+        },
+        {
+          "Properties": "Tensile Elongation",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "> 10 %"
+        },
+        {
+          "Properties": "Tensile Strength",
+          "Test condition": "",
+          "Test method": "ASTM D638",
+          "Value & unit": "3480.90570552 psi"
+        }
+      ],
+      "section": "Mechanical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "1/8 in (3.2 mm) section",
+          "Test method": "ASTM D955",
+          "Value & unit": "1.4 - 2 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "",
+          "Test method": "ASTM D1238",
+          "Value & unit": "2 - 8 g/10 min"
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.04"
+        }
+      ],
+      "section": "Physical properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "1/8 in (3.2 mm) section",
+          "Test method": "ASTM D955",
+          "Value & unit": "1.4 - 2 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.04"
+        }
+      ],
+      "section": "Physical properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Linear Mold Shrinkage",
+          "Test condition": "1/8 in (3.2 mm) section",
+          "Test method": "ASTM D955",
+          "Value & unit": "1.4 - 2 %"
+        },
+        {
+          "Properties": "Melt Mass-Flow Rate (MFR or MFI = Melt Flow Index or MI = Melt Index)",
+          "Test condition": "",
+          "Test method": "ASTM D1238",
+          "Value & unit": ""
+        },
+        {
+          "Properties": "Specific Gravity",
+          "Test condition": "",
+          "Test method": "ASTM D792",
+          "Value & unit": "1.04"
+        }
+      ],
+      "section": "Physical properties-Imperial units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "87 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "58 °C"
+        }
+      ],
+      "section": "Thermal properties-Supplier data"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "87 °C"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "58 °C"
+        }
+      ],
+      "section": "Thermal properties-SI units"
+    },
+    {
+      "headers": [
+        "Properties",
+        "Value & unit",
+        "Test condition",
+        "Test method"
+      ],
+      "rows": [
+        {
+          "Properties": "Deflection Temperature at 0.46 MPa (66 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "188.6 °F"
+        },
+        {
+          "Properties": "Deflection Temperature at 1.8 MPa (264 psi)",
+          "Test condition": "",
+          "Test method": "ASTM D648",
+          "Value & unit": "136.4 °F"
+        }
+      ],
+      "section": "Thermal properties-Imperial units"
+    }
+  ]
+}
